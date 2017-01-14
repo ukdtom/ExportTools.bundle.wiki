@@ -2,7 +2,7 @@ Welcome to the ExportTools.bundle.
 
 This is a plug-in, that will show up in [Plex](https://plex.tv/) as a channel, but is a lot more.
 
-It'll allow you to export a section into a [CSV file](http://en.wikipedia.org/wiki/Comma-separated_values),
+It'll allow you to export a section into a [csv file](http://en.wikipedia.org/wiki/Comma-separated_values),
 or to an [xlsx file](https://en.wikipedia.org/wiki/Microsoft_Excel)
 
 Please click below for further information:
