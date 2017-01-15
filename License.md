@@ -1,0 +1,1 @@
+This tool is licenced as [Unlicense](https://github.com/ukdtom/ExportTools.bundle/blob/master/LICENSE)
