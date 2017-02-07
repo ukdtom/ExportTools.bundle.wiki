@@ -6,7 +6,7 @@ Use the [Unsupported AppStore V2 for Plex](http://forums.plex.tv/discussion/1262
 
 To install this, either fork it, and use it, (and hopefully contribute with some code), or....
 
-Click on the "["Download Zip"](https://github.com/ukdtom/ExportTools.bundle/archive/master.zip)" button to the right of the main screen
+Download the [latest release](https://github.com/ukdtom/ExportTools.bundle/releases/latest)
 
 Extract zip, and copy it to your Plex Server at the following location:
 
