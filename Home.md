@@ -1,7 +1,8 @@
 Welcome to the ExportTools.bundle.
 
 **NOTE**
-If running PMS on Windows, V1.3 or newer of PMS is required, if exporting to xlsx format
+If running PMS on Windows, V1.4 or newer of PMS is required, if exporting to xlsx format.
+If not, use csv as output format on Windows
 
 This is a plug-in, that will show up in [Plex](https://plex.tv/) as a channel, but is a lot more.
 
