@@ -1,7 +1,7 @@
 To configure this plug-in, click on the little gear icon on top right, after launching the Channel
 
 ### Export Path
-When this channel is launched the first time, it'll default to put the exported file in the same directory as the library you are trying to export. To use a custom directory, do the following:
+When this channel is launched the first time, it'll default to put the exported file in the same directory as the first path of the library you are trying to export. To use a custom directory, do the following:
 
 Deselect the setting for "Auto Select Export path to match the section exported"
 
