@@ -19,6 +19,7 @@ All Simple fields, as well as:
 * 'Originally Available At'
 * 'Added At'
 * 'Updated At'
+* 'File Name'
 
 # Audio
 ## Simple
@@ -36,6 +37,7 @@ All Simple fields, as well as:
 * 'Duration'
 * 'Added At'
 * 'Updated At'
+* 'File Name'
 
 # Photo
 ## Simple
@@ -51,3 +53,4 @@ All Simple fields, as well as:
 * 'Originally Available At'
 * 'Added At'
 * 'Updated At'
+* 'File Name'
