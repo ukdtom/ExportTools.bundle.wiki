@@ -21,7 +21,7 @@ Please click below for further information:
 * [The result](https://github.com/ukdtom/ExportTools.bundle/wiki/The-Result)
 * [Trouble Shooting](https://github.com/ukdtom/ExportTools.bundle/wiki/Troble-Shooting)
 * [Community Tips & Tricks] (https://github.com/ukdtom/ExportTools.bundle/wiki/Community-Tips-&-Tricks)
-* [Forum link](https://forums.plex.tv/discussion/103115)
+* [Forum link](https://forums.plex.tv/discussion/254248)
 * [Developer....Look here](https://github.com/ukdtom/ExportTools.bundle/wiki/Developer)
 * [License](https://github.com/ukdtom/ExportTools.bundle/wiki/License)
 * [Credits](https://github.com/ukdtom/ExportTools.bundle/wiki/Credits)
