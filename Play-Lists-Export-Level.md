@@ -6,20 +6,21 @@ Here's the fields that will be exported from a play list:
 * 'Type'
 * 'TV-Show'
 * 'Title'
+* 'Original Title'
+* 'Studio'
 * 'Rating'
 * 'Summary'
 * 'Year'
+* 'Duration'
+* 'File Name'
 
 ## Basic
 All Simple fields, as well as:
-* 'Studio'
 * 'Content Rating'
 * 'Tagline'
-* 'Duration'
 * 'Originally Available At'
 * 'Added At'
 * 'Updated At'
-* 'File Name'
 
 # Audio
 ## Simple
@@ -30,14 +31,14 @@ All Simple fields, as well as:
 * 'Title'
 * 'Summary'
 * 'Year'
+* 'Duration'
+* 'File Name'
 
 ## Basic
 All Simple fields, as well as:
 * 'Rating Count'
-* 'Duration'
 * 'Added At'
 * 'Updated At'
-* 'File Name'
 
 # Photo
 ## Simple
@@ -47,10 +48,11 @@ All Simple fields, as well as:
 * 'Title'
 * 'Summary'
 * 'Year'
+* 'File Name'
 
 ## Basic
 All Simple fields, as well as:
 * 'Originally Available At'
 * 'Added At'
 * 'Updated At'
-* 'File Name'
+
