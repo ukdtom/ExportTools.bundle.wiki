@@ -19,12 +19,12 @@ Please click below for further information:
 * [[Photo Export Levels|Photo-Export-Level]]
 * [[Play lists Export Levels|Play-Lists-Export-Level]]
 * [[The result|The-Result]]
-* [[Trouble Shooting|Troble-Shooting]]
-* [Community Tips & Tricks](https://github.com/ukdtom/ExportTools.bundle/wiki/Community-Tips-&-Tricks)
+* [[Trouble Shooting|Trouble-Shooting]]
+* [[Community Tips & Tricks|Community-Tips-&-Tricks]]
 * [Forum link](https://forums.plex.tv/discussion/254248)
-* [Developer....Look here](https://github.com/ukdtom/ExportTools.bundle/wiki/Developer)
-* [License](https://github.com/ukdtom/ExportTools.bundle/wiki/License)
-* [Credits](https://github.com/ukdtom/ExportTools.bundle/wiki/Credits)
+* [[Developer....Look here|Developer]]
+* [License|License]]
+* [[Credits|Credits]]
 
 Best Regards
 
