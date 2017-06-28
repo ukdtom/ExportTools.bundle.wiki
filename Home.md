@@ -11,6 +11,7 @@ or to an [xlsx file](https://en.wikipedia.org/wiki/Microsoft_Excel)
 
 Please click below for further information:
 
+* [Installation|Installation]]
 * [Installation](https://github.com/ukdtom/ExportTools.bundle/wiki/Installation)
 * [Configuration](https://github.com/ukdtom/ExportTools.bundle/wiki/Configuration)
 * [Movie Export levels](https://github.com/ukdtom/ExportTools.bundle/wiki/Movie-Export-Level)
@@ -20,7 +21,7 @@ Please click below for further information:
 * [Play lists Export Levels](https://github.com/ukdtom/ExportTools.bundle/wiki/Play-Lists-Export-Level)
 * [The result](https://github.com/ukdtom/ExportTools.bundle/wiki/The-Result)
 * [Trouble Shooting](https://github.com/ukdtom/ExportTools.bundle/wiki/Troble-Shooting)
-* [Community Tips & Tricks] (https://github.com/ukdtom/ExportTools.bundle/wiki/Community-Tips-&-Tricks)
+* [Community Tips & Tricks](https://github.com/ukdtom/ExportTools.bundle/wiki/Community-Tips-&-Tricks)
 * [Forum link](https://forums.plex.tv/discussion/254248)
 * [Developer....Look here](https://github.com/ukdtom/ExportTools.bundle/wiki/Developer)
 * [License](https://github.com/ukdtom/ExportTools.bundle/wiki/License)
