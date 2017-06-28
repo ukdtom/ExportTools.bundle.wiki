@@ -23,7 +23,7 @@ Please click below for further information:
 * [[Community Tips & Tricks|Community-Tips-&-Tricks]]
 * [Forum link](https://forums.plex.tv/discussion/254248)
 * [[Developer....Look here|Developer]]
-* [License|License]]
+* [[License|License]]
 * [[Credits|Credits]]
 
 Best Regards
