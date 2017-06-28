@@ -11,7 +11,7 @@ or to an [xlsx file](https://en.wikipedia.org/wiki/Microsoft_Excel)
 
 Please click below for further information:
 
-* [Installation|Installation]]
+* [[Installation|Installation]]
 * [Installation](https://github.com/ukdtom/ExportTools.bundle/wiki/Installation)
 * [Configuration](https://github.com/ukdtom/ExportTools.bundle/wiki/Configuration)
 * [Movie Export levels](https://github.com/ukdtom/ExportTools.bundle/wiki/Movie-Export-Level)
