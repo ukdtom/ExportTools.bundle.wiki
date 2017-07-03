@@ -25,6 +25,7 @@ All of above, and:
 * Thumbs uri
 * Collection
 * Locked Fields
+* View Count
 
 All of above, and:
 	
@@ -126,6 +127,7 @@ All of above, and:
 * PMS Export Path       (Where subtitles etc are stored)
 
 ## Show only 1    (Here we export only show info, and not episode info, and as such, much faster)
+* Media ID
 * Title
 * Sort Title
 * Original Title
@@ -138,4 +140,12 @@ All of above, and:
 * Poster url
 
 ## Show only 2    (All of Show 1, as well as fields below)
+* Directors
+* Writers
+* Roles
+* Genres
+
+## Show only 2    (All of Show 1 + 2, as well as fields below)
+* Location
 * MetaDB Link
+* Labels
