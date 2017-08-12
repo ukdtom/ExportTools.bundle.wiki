@@ -146,3 +146,31 @@ Special levels are stand-alones, that do not include previous levels
 * Year
 * Release date
 * Audio Language
+
+## Special Level 2
+* Title
+* Audio Stream Language
+* Audio Title
+* Container
+* Part File
+* Audio Stream Index
+* Audio Stream Language Code
+
+## Special Level 3
+* Media ID
+* Rating
+* Title
+* Year
+* Genres
+* Country
+* Directors
+* Summary
+* Subtitle Languages
+* Subtitle Codec
+* Subtitle Forced
+* Video Resolution
+* Bitrate
+* Audio Codec
+* Video Codec
+* Container
+* MetaDB Link
