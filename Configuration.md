@@ -24,6 +24,15 @@ Note: If above fails, then check out the [Community Tips & Tricks](https://githu
 ### Wrap Lines
 Since some fields can be very long, you have the option to wrap the lines, meaning that after "Max line length", the field will continue on a new line
 
+### Seperator
+Here you can change the default separator, if exporting to a CSV file
+
+### Default Sort title to title, if empty
+If the Sort Title is not set, then export it as the title, instead of N/A
+
+### Default Original Title to title, if empty
+If the Original Title is not set, then export it as the title, instead of N/A
+
 ### Movie export level
 You can select between 7 different export levels, namely "Level 1" up to "Level 666"
 The differences between those levels, is the amount of data extracted for your movie sections, so try them out
