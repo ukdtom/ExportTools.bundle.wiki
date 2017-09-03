@@ -27,10 +27,10 @@ Since some fields can be very long, you have the option to wrap the lines, meani
 ### Seperator
 Here you can change the default separator, if exporting to a CSV file
 
-### Default Sort title to title, if empty
+### Default Sort Title to Title, if empty
 If the Sort Title is not set, then export it as the title, instead of N/A
 
-### Default Original Title to title, if empty
+### Default Original Title to Title, if empty
 If the Original Title is not set, then export it as the title, instead of N/A
 
 ### Movie export level
