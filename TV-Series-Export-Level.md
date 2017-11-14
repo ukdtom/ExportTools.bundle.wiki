@@ -145,7 +145,7 @@ All of above, and:
 * Roles
 * Genres
 
-## Show only 2    (All of Show 1 + 2, as well as fields below)
+## Show only 3    (All of Show 1 + 2, as well as fields below)
 * Location
 * MetaDB Link
 * Labels
