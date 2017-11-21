@@ -13,6 +13,7 @@ All of above, and:
 * Duration
 * Added
 * Updated
+* User rating
 
 All of above, and:
 
