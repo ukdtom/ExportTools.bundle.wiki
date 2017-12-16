@@ -9,7 +9,7 @@ All of above, and:
 ## Level 2
 * Rating Count
 * Track No
-* Year
+* Year  (Premium Library only)
 * Duration
 * Added
 * Updated
