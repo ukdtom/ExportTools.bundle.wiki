@@ -149,3 +149,4 @@ All of above, and:
 * Location
 * MetaDB Link
 * Labels
+* Collections
