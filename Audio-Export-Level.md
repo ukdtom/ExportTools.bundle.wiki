@@ -54,3 +54,9 @@ All of above, and:
 * Lyrics Codec
 * Lyrics Provider
 * Lyrics Timed
+* Album Gain
+* Album Peak
+* Album Range
+* Loudness
+* lra
+* Peak
