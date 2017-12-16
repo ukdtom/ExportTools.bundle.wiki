@@ -1,13 +1,15 @@
 ## Level 1
-* Track ID
+* Media ID
 * Title
-* Artist
+* Album Artist
 * Album
+* Artist
 
 All of above, and:
 
 ## Level 2
 * Rating Count
+* User Rating
 * Track No
 * Year  (Premium Library only)
 * Duration
