@@ -20,7 +20,7 @@ Please click below for further information:
 * [[Play lists Export Levels|Play-Lists-Export-Level]]
 * [[The result|The-Result]]
 * [[Trouble Shooting|Trouble-Shooting]]
-* [[Community Tips & Tricks|Community-Tips-&-Tricks]]
+* [[Community Tips & Tricks|Community-Tips-and-Tricks]]
 * [Forum link](https://forums.plex.tv/discussion/254248)
 * [[Developer....Look here|Developer]]
 * [[License|License]]
