@@ -8,7 +8,7 @@ Then locate the ones named : "com.plexapp.plugins.ExportTools.log" and could als
 
 Logs can be provided to me publicly here, or if private is preferred, by Plex forums, where my ID is [dane22](https://forums.plex.tv/profile/dane22)
 
-Alternative, use WebTools to download the logs
+Alternative, use [WebTools](https://github.com/ukdtom/WebTools.bundle/wiki) to download the logs
 
 You can find the forum thread for this plug-in [here](http://forums.plex.tv/discussion/254248)
 
