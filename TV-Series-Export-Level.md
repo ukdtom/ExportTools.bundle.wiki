@@ -48,7 +48,9 @@ All of above, and:
 
 ## Level 4
 * MetaDb link (Supports TheTVDb, TheMovieDB, AniDB)
+* Part File Combined
 * Part File
+* Part File Path
 * Part Duration
 * Part Size
 * Part Size as Bytes
