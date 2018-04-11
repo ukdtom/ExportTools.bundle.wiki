@@ -65,7 +65,9 @@ All of above, and:
 All of above, and:
 
 ## Level 5
+* Part File Combined
 * Part File
+* Part File Path
 * Part Size
 * Part Size as Bytes
 * Part Indexed
