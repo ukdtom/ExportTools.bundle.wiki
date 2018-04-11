@@ -31,7 +31,9 @@ All of above, and:
 
 ## Level 4
 * Part Duration
+* Part File Combined
 * Part File
+* Part File Path
 * Part Size
 * Part Size as Bytes
 * Part Container
