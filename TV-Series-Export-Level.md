@@ -80,6 +80,8 @@ All of above, and:
 * Video Stream Codec ID
 * Video Stream Color Range
 * Video Stream Color Space
+* Video Stream Color Primaries
+* Video Stream Color Trc
 * Video Stream Duration
 * Video Stream Frame Rate
 * Video Stream Frame Rate Mode
