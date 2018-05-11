@@ -97,6 +97,10 @@ All of above, and:
 * Video Stream Codec
 * Video Stream Codec ID
 * Video Stream Chroma Sub Sampling
+* Video Stream Color Primaries
+* Video Stream Color Range
+* Video Stream Color Space
+* Video Stream Color Trc
 * Video Stream Cabac
 * Video Stream Anamorphic
 * Video Stream Language Code
