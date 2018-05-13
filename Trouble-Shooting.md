@@ -18,4 +18,4 @@ You can find the forum thread for this plugin [here](http://forums.plex.tv/discu
 
 ***
 
-[[Home|Home]] | [[Back|Configuration]] | [[Next|TV-Series-Export-Level]]
+[[Home|Home]] | [[Back|Play-Lists-Export-Level]] | [[Next|Community-Tips-and-Tricks]]
