@@ -2,7 +2,7 @@
 
 Here are the fields that will be exported for a movie:
 
-## Level 1
+### Level 1
 * Media ID
 * Title
 * Sort title
@@ -15,7 +15,7 @@ Here are the fields that will be exported for a movie:
 
 All of above, and:
 
-## Level 2
+### Level 2
 * View Count
 * Last Viewed at
 * Tagline
@@ -28,7 +28,7 @@ All of above, and:
 
 All of above, and:
 
-## Level 3
+### Level 3
 * Labels
 * Locked Fields
 * Extras
@@ -52,7 +52,7 @@ All of above, and:
 
 All of above, and:
 
-## Level 4
+### Level 4
 * Video Resolution
 * Bitrate
 * Width
@@ -66,7 +66,7 @@ All of above, and:
 
 All of above, and:
 
-## Level 5
+### Level 5
 * Part File Combined
 * Part File
 * Part File Path
@@ -81,7 +81,7 @@ All of above, and:
 
 All of above, and:
 
-## Level 6
+### Level 6
 * Video Stream Title
 * Video Stream Default
 * Video Stream Index
@@ -140,7 +140,7 @@ All of above, and:
 
 All of above, and:
 
-## Level 666
+### Level 666
 * PMS Media Path      (Where subtitles, bif files (Index) etc are stored) (costly level...Req. an additional call pr. movie
 
 ***
@@ -149,13 +149,13 @@ Special levels are stand-alones, that do not include previous levels
 
 ***
 
-## Special Level 1
+### Special Level 1
 * Title
 * Year
 * Release date
 * Audio Language
 
-## Special Level 2
+### Special Level 2
 * Title
 * Audio Stream Language
 * Audio Title
@@ -164,7 +164,7 @@ Special levels are stand-alones, that do not include previous levels
 * Audio Stream Index
 * Audio Stream Language Code
 
-## Special Level 3
+### Special Level 3
 * Media ID
 * Rating
 * Title
@@ -182,3 +182,7 @@ Special levels are stand-alones, that do not include previous levels
 * Video Codec
 * Container
 * MetaDB Link
+
+***
+
+[[Home|Home]] | [[Back|Configuration]] | [[Next|TV-Series-Export-Level]]
