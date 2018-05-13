@@ -141,7 +141,7 @@ All of the above, and:
 ### Level 666
 All of the above, and:
 
-* PMS Media Path      (Where subtitles, bif files (Index) etc are stored) (costly level...Req. an additional call pr. movie
+* PMS Media Path (Where subtitles, bif files (Index), etc. are stored) This is a costly level as it requires an additional call for every movie.
 
 ***
 
