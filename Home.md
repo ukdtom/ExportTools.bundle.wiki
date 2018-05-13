@@ -1,4 +1,9 @@
-Welcome to the ExportTools.bundle.
+# ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon.png) Welcome to the ExportTools Help Wiki!
+
+[![GitHub issues](https://img.shields.io/github/issues/ukdtom/ExportTools.bundle.svg?style=flat)](https://github.com/ukdtom/ExportTools.bundle/issues) [![](https://img.shields.io/github/release/ukdtom/ExportTools.bundle.svg?style=flat)](https://github.com/ukdtom/ExportTools.bundle/releases) [![Download of latest release](https://img.shields.io/github/downloads/ukdtom/ExportTools.bundle/latest/total.svg?style=flat)](https://github.com/ukdtom/ExportTools.bundle/releases/latest)
+
+***
+
 
 **NOTE**
 If running PMS on Windows, V1.4 or newer of PMS is required, if exporting to xlsx format.
