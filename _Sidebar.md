@@ -16,7 +16,7 @@
 * [[Trouble Shooting|Trouble-Shooting]]
 * [[Community Tips & Tricks|Community-Tips-and-Tricks]]
 * [[Developers...Look here|Developer]]
-* [Forum link](https://forums.plex.tv/discussion/254248)
+* [Forum link](https://forums.plex.tv/discussion/254248/rel-exporttools/p1)
 
 ### Licences
 * [[Licenses|License]]
