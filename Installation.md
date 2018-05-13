@@ -2,24 +2,23 @@
 
 Use the Unsupported AppStore V2 for Plex which is an integral part of [WebTools](http://forums.plex.tv/discussion/288191/webtools-unsupported-appstore/p1)
 
-## Manual Installation:
+### Manual Installation
+If you want/need to install WebTools or ExportTools manually, follow these steps:
 
-To install this, either fork it, and use it, (and hopefully contribute with some code), or....
+* [Download WebTools here](https://github.com/dagalufh/WebTools.bundle/releases/latest) 
+* Extract all files from the zip file
+* Copy the extracted files to the [Plug-ins directory](https://support.plex.tv/hc/en-us/articles/201106098)
+* Make sure the directory is named WebTools.bundle (and **NOT** WebTools.bundle-master)
+* Make sure the WebTools.bundle directory contains a directory named "Contents". If not, then you might be one directory too high!
+* If running Linux or Mac OS X, also make sure that the user running Plex Media Server has the correct permissions to the WebTools.bundle directory and it's contents.
 
-Download the [latest release](https://github.com/ukdtom/ExportTools.bundle/releases/latest)
+**Note:** You cannot currently install WebTools on the Nvidia Shield TV. See the Plex [Nvidia Shield](https://forums.plex.tv/categories/nvidia-shield) forum for details.
 
-Extract zip, and copy it to your Plex Server at the following location:
+Your Plug-ins folder should look something like this after manually installing WebTools.
+![](https://github.com/ukdtom/WebTools.bundle/blob/master/Wiki/WebTools/Installation/IWT-image01.png)
 
-<Plex Server Install Directory>\Library\Plex Media Server\Plug-ins, so all the files from this download ends up in a directory named "ExportTools.bundle"
+YUN = Your User Name.
 
-Also take a look here for [location of the Plug-ins folder](https://plexapp.zendesk.com/hc/en-us/articles/201106098-How-do-I-find-the-Plug-Ins-folder-)
+***
 
-Then restart your Plex Server, and look under Channels (Under Applications if running from a Samsung device), where you should be able to find a new channel (Might have to wait some time before it shows, if running on a slow PMS server, aka an ARM based one)
-
-Click on the new Channel, and select Preferences (Little gear icon on top right)
-
-Note that it's strongly recommended, that you run an optimize of your database before running this plug-in, in order to make it faster, as well as to avoid a timeout when scanning the database.
-
-To optimize, on the main page of the web-manager, select @ the upper right the button named "More"
-
-[Back](https://github.com/ukdtom/ExportTools.bundle/wiki)
+[[Home|Home]] | [[Back|About]] | [[Next|Configure]]
