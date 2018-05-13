@@ -38,27 +38,27 @@ If the Original Title is not set, then export it as the title, instead of N/A
 ### Movie export level
 You can select between 7 different export levels, namely "Level 1" up to "Level 666"
 The differences between those levels, is the amount of data extracted for your movie sections, so try them out
-To see the difference, look [here](https://github.com/ukdtom/ExportTools.bundle/wiki/Movie-Export-Level)
+To see the difference, see [here](https://github.com/ukdtom/ExportTools.bundle/wiki/Movie-Export-Level)
 
 ### TV export level
 You can select between 7 different export levels, namely "Level 1" up to "Level 666"
 The differences between those levels, is the amount of data extracted for your TV sections
-To see the difference, look [here](https://github.com/ukdtom/ExportTools.bundle/wiki/TV-Series-Export-Level)
+To see the difference, see [here](https://github.com/ukdtom/ExportTools.bundle/wiki/TV-Series-Export-Level)
 
 ### Audio export level
 You can select between 5 different levels, namely "Level 1" up to "Level 5"
 The differences between those levels is the amount of data extracted from Plex.
-To see the difference, look [here](https://github.com/ukdtom/ExportTools.bundle/wiki/Audio-Export-Level)
+To see the difference, see [here](https://github.com/ukdtom/ExportTools.bundle/wiki/Audio-Export-Level)
 
 ### Photo export level
 You can select between 3 different levels, namely "Level 1" up to "Level 3"
 The differences between those levels is the amount of data extracted from Plex.
-To see the difference, look [here](https://github.com/ukdtom/ExportTools.bundle/wiki/Photo-Export-Level)
+To see the difference, see [here](https://github.com/ukdtom/ExportTools.bundle/wiki/Photo-Export-Level)
 
 ### Playlist export level
 You can select between "Simple" and "Basic"
 The differences between those levels is the amount of data extracted from Plex.
-To see the difference, look [here](https://github.com/ukdtom/ExportTools.bundle/wiki/Play-Lists-Export-Level)
+To see the difference, see [here](https://github.com/ukdtom/ExportTools.bundle/wiki/Play-Lists-Export-Level)
 
 ### Check if files actually exist
 If this is selected, then the fields named "Accessible" and "Exists" will be populated with either one or zero on the following conditions:
@@ -69,7 +69,7 @@ If this is selected, then the fields named "Accessible" and "Exists" will be pop
 Accessible means the file can be read.
 
 Exists means the file exists
-(Depending on permissions the two things can be different)
+(Depending on permissions the two things may be different)
 
 ***
 
