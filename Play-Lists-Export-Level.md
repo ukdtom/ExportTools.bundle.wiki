@@ -60,5 +60,5 @@ All Simple fields, as well as:
 
 ***
 
-[[Home|Home]] | [[Back|Photo-Export-Level]] | [[Next|The-Result]]
+[[Home|Home]] | [[Back|Photo-Export-Level]] | [[Next|Trouble-Shooting]]
 
