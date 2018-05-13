@@ -12,7 +12,7 @@ This Wiki only exists due to the hard work of [trumpy81](http://forums.plex.tv/p
 
 **Note:** Before using ExportTools, you must have a fully installed and working Plex Media Server installation. To download and to configure Plex Media Server, see the support pages at [Plex](https://support.plex.tv/hc/en-us).
 
-This plugin is brought to you by the Lead Developer [dane22](https://forums.plex.tv/messages/add/dane22)
+This plugin is brought to you by the Lead Developer [dane22](http://forums.plex.tv/profile/discussions/dane22) !
 
 **Note:** If you find any mistakes or omissions in this wiki, please alert [trumpy81](https://forums.plex.tv/messages/add/trumpy81), thanks!
 
