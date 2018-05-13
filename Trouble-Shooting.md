@@ -12,7 +12,7 @@ They will be named: "com.plexapp.plugins.ExportTools.log" please gather all of t
 
 Logs can be provided publicly in your issues thread, or if you prefer to keep them private, then attach them to a private message sent to [dane22](https://forums.plex.tv/profile/dane22)
 
-Alternatively, use the [WebTools](https://github.com/ukdtom/WebTools.bundle/wiki) plugin to download the logs and attach the .zip file to your issue report or to a private message to dane22.
+Alternatively, use the [WebTools](https://github.com/ukdtom/WebTools.bundle/wiki) plugin to download the logs and attach the .zip file to your issue report or to a private message sent to dane22.
 
 You can find the forum thread for this plugin [here](http://forums.plex.tv/discussion/254248)
 
