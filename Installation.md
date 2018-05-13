@@ -1,4 +1,6 @@
-## Easy Installation:
+# ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) Installing ExportTools
+
+### Easy Installation:
 
 Use the Unsupported AppStore V2 for Plex which is an integral part of [WebTools](http://forums.plex.tv/discussion/288191/webtools-unsupported-appstore/p1)
 
