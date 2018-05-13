@@ -12,8 +12,7 @@
 * [[Photo Export Levels|Photo-Export-Level]]
 * [[Play lists Export Levels|Play-Lists-Export-Level]]
 
-### Header
-* [[The result|The-Result]]
+### Further Help
 * [[Trouble Shooting|Trouble-Shooting]]
 * [[Community Tips & Tricks|Community-Tips-and-Tricks]]
 * [Forum link](https://forums.plex.tv/discussion/254248)
