@@ -1,6 +1,6 @@
 # ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) Trouble Shooting
 
-If you encounter an issue, please create an issue report by clicking on the Issues tab above. We might ask you for the ExportTools plugin logs.
+If you encounter an issue, please create an issue report by clicking on the Issues tab above. Please fill out the information requested on the issue report page. We may also ask you for the ExportTools plugin logs.
 
 To locate the ExportTools plugin logs:
 
