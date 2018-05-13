@@ -10,4 +10,4 @@ See the lists under Export Levels for more details.
 
 ***
 
-[[Back|Home]] | [[Next|Installation]]
+[[Home|Home]] | [[Back|Home]] | [[Next|Installation]]
