@@ -4,4 +4,4 @@ This tool is licenced under the [Unlicense](https://github.com/ukdtom/ExportTool
 
 ***
 
-[[Home|Home]] | [[Back|Developer]] | [[Next|Credits]]
+[[Home|Home]] | [[Back|Developer]] | [[Next|License-for-xlsxwriter]]
