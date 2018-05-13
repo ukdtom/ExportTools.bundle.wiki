@@ -17,11 +17,11 @@ On Linux (QNAP example shown), it could be something like /share/MD0_DATA/Export
 
 Then when launching the ExportTools plugin, enter the path from above.
 
-During an export, a directory below the export path will be created named ExportTools and in there, you'll find the exported csv or xlsx files following a naming standard of:
+During an export, a directory below the export path will be created named ExportTools and in there you'll find the exported csv or xlsx files following a naming standard of:
 
-Name of Section-TimeStamp.csv or Name of Section-TimeStamp.xlsx
+**Name of Section-TimeStamp.csv or Name of Section-TimeStamp.xlsx**
 
-Note: If the above fails, then check out the [Community Tips & Tricks](https://github.com/ukdtom/ExportTools.bundle/wiki/Community-Tips-&-Tricks)
+**Note:** If the above fails, then check out the [Community Tips & Tricks](https://github.com/ukdtom/ExportTools.bundle/wiki/Community-Tips-&-Tricks)
 
 ### Wrap Lines
 Since some fields can be very long, you have the option to wrap the lines, meaning that after "Max line length", the field will continue on a new line
