@@ -4,6 +4,6 @@ ExportTools is designed to allow you to export a list of all the files found in 
 
 The file may then be opened in Apache Open Office, Microsoft Office or any suitable program.
 
-The file will contain a plethora of information about the files in your Plex library.
+The file will contain a plethora of information about the files in your Plex library based on the export levels you choose in ExportTools preferences.
 
 See the lists under Export Levels for more details.
