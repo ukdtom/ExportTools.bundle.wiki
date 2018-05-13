@@ -60,8 +60,8 @@ You can select between "Simple" and "Basic"
 The differences between those levels is the amount of data extracted from Plex.
 To see the difference, look [here](https://github.com/ukdtom/ExportTools.bundle/wiki/Play-Lists-Export-Level)
 
-### Check if files actually exists
-If this is selected, then the fields named "Accessible" and "Exists" will be populated with either one or zerro on the following conditions:
+### Check if files actually exist
+If this is selected, then the fields named "Accessible" and "Exists" will be populated with either one or zero on the following conditions:
 - Movie level 3 or above
 - TV-Show level 4 or above
 - Audio level 5 or above
@@ -71,4 +71,6 @@ Accessible means the file can be read.
 Exists means the file exists
 (Depending on permissions the two things can be different)
 
-[Back](https://github.com/ukdtom/ExportTools.bundle/wiki)
+***
+
+[[Home|Home]] | [[Back|Installation]] | [[Next|Locate-ET]]
