@@ -19,7 +19,8 @@
 * [Forum link](https://forums.plex.tv/discussion/254248/rel-exporttools/p1)
 
 ### Licences
-* [[Licenses|License]]
+* [[ExportTools|License]]
+* [[XlsxWriter|License-for-xlsxwriter]]
 
 ### Credits
 * [[Credits|Credits]]
