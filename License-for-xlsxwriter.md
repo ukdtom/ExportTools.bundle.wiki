@@ -1,5 +1,7 @@
-Export tools use a 3.party library, named [XlsxWriter](https://github.com/jmcnamara/XlsxWriter).
+# ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) License for xlsxwriter
 
-You can find it's license [here](https://github.com/ukdtom/ExportTools.bundle/blob/master/Contents/Libraries/Shared/xlsxwriter/LICENSE.txt)
+Export tools uses a 3rd Party library named [XlsxWriter](https://github.com/jmcnamara/XlsxWriter).
 
-[[Home|Home]] | [[Back|Developer]] | [[Next|Credits]]
+You can find the XlsxWriter license [here](https://github.com/ukdtom/ExportTools.bundle/blob/master/Contents/Libraries/Shared/xlsxwriter/LICENSE.txt)
+
+[[Home|Home]] | [[Back|License]] | [[Next|Credits]]
