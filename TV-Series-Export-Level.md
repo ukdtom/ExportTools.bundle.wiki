@@ -1,6 +1,8 @@
-Here's the fields that will be exported for a tv-serie:
+# ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) TV Series Export Levels
 
-## Level 1
+Here are the fields that will be exported for a TV Series:
+
+### Level 1
 * TV Show ID
 * Series Title
 * Episode Sort Title
@@ -14,7 +16,7 @@ Here's the fields that will be exported for a tv-serie:
 
 All of above, and:
 
-## Level 2
+### Level 2
 * Studio
 * Originally Aired
 * Directors
@@ -29,7 +31,7 @@ All of above, and:
 
 All of above, and:
 	
-## Level 3
+### Level 3
 * Media Video Resolution
 * Media Video Duration
 * Media Video Bitrate
@@ -46,7 +48,7 @@ All of above, and:
 
 All of above, and:
 
-## Level 4
+### Level 4
 * MetaDb link (Supports TheTVDb, TheMovieDB, AniDB)
 * Part File Combined
 * Part File
@@ -66,7 +68,7 @@ All of above, and:
 
 All of above, and:
 
-## Level 5
+### Level 5
 * Video Stream Title
 * Video Stream Default
 * Video Stream Codec
@@ -97,7 +99,7 @@ All of above, and:
 
 All of above, and:
 
-## Level 6
+### Level 6
 * Audio Stream Selected
 * Audio Stream Default
 * Audio Stream Codec
@@ -127,10 +129,10 @@ All of above, and:
 
 All of above, and:
 
-## Level 666
+### Level 666
 * PMS Export Path       (Where subtitles etc are stored)
 
-## Show only 1    (Here we export only show info, and not episode info, and as such, much faster)
+### Show only 1    (Here we export only show info, and not episode info, and as such, much faster)
 * Media ID
 * Title
 * Sort Title
@@ -143,14 +145,18 @@ All of above, and:
 * Studio
 * Poster url
 
-## Show only 2    (All of Show 1, as well as fields below)
+### Show only 2    (All of Show 1, as well as fields below)
 * Directors
 * Writers
 * Roles
 * Genres
 
-## Show only 3    (All of Show 1 + 2, as well as fields below)
+### Show only 3    (All of Show 1 + 2, as well as fields below)
 * Location
 * MetaDB Link
 * Labels
 * Collections
+
+***
+
+[[Home|Home]] | [[Back|Movie-Export-Level]] | [[Next|Audio-Export-Level]]
