@@ -11,6 +11,8 @@ All the people that [contributed towards Plex2CSV](https://github.com/ukdtom/ple
 
 Wiki built by trumpy81.
 
+**Note:** If you find any mistakes or omissions in this wiki, please alert [trumpy81](https://forums.plex.tv/messages/add/trumpy81), thanks!
+
 ***
 
 [[Home|Home]] | [[Back|License]]
