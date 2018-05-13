@@ -1,16 +1,21 @@
-If you create an issue here, we might ask you for a log from the plug-in
+# ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) Trouble Shooting
 
-To locate the log, look here:
+If you encounter an issue, please create an issue report by clicking on the Issues tab above. We might ask you for the ExportTools plugin logs.
+
+To locate the ExportTools plugin logs:
 
 [PMS Logs](https://plexapp.zendesk.com/hc/en-us/articles/200250417-Log-File-Locations)
 
-Then locate the ones named : "com.plexapp.plugins.ExportTools.log" and could also be followed by a .number
+Then locate the ExportTools logs in the PMS Plugin Logs folder.
 
-Logs can be provided to me publicly here, or if private is preferred, by Plex forums, where my ID is [dane22](https://forums.plex.tv/profile/dane22)
+They will be named: "com.plexapp.plugins.ExportTools.log" please gather all of the logs followed by a number as well.
 
-Alternative, use [WebTools](https://github.com/ukdtom/WebTools.bundle/wiki) to download the logs
+Logs can be provided to me publicly in your issues thread, or if you prefer to keep them private, then attach them to a private message sent to [dane22](https://forums.plex.tv/profile/dane22)
 
-You can find the forum thread for this plug-in [here](http://forums.plex.tv/discussion/254248)
+Alternatively, use the [WebTools](https://github.com/ukdtom/WebTools.bundle/wiki) plugin to download the logs and attach the .zip file to your issue report or to a private message to dane22.
 
+You can find the forum thread for this plugin [here](http://forums.plex.tv/discussion/254248)
 
-[Back](https://github.com/ukdtom/ExportTools.bundle/wiki)
+***
+
+[[Home|Home]] | [[Back|Configuration]] | [[Next|TV-Series-Export-Level]]
