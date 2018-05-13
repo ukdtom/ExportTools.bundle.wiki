@@ -1,8 +1,8 @@
-## Easy Way:
+## Easy Installation:
 
-Use the [Unsupported AppStore V2 for Plex](http://forums.plex.tv/discussion/126254)
+Use the Unsupported AppStore V2 for Plex which is an integral part of [WebTools](http://forums.plex.tv/discussion/288191/webtools-unsupported-appstore/p1)
 
-## Manual Way:
+## Manual Installation:
 
 To install this, either fork it, and use it, (and hopefully contribute with some code), or....
 
