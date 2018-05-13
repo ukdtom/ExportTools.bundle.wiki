@@ -3,7 +3,7 @@
 Use the Unsupported AppStore V2 for Plex which is an integral part of [WebTools](http://forums.plex.tv/discussion/288191/webtools-unsupported-appstore/p1)
 
 ### Manual Installation
-If you want/need to install WebTools or ExportTools manually, follow these steps:
+If you want/need to install ExportTools or WebTools manually, follow these steps:
 
 * [Download ExportTools here](https://github.com/ukdtom/ExportTools.bundle/archive/master.zip) or [Download WebTools here](https://github.com/dagalufh/WebTools.bundle/releases/latest)
 * Extract all files from the zip file
