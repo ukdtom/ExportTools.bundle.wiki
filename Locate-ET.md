@@ -16,4 +16,4 @@ If you have not installed or configured ExportTools yet, then see the following 
 
 ***
 
-[[Home|Home]] | [[Back|Configure]] | [[Next|Subs]]
+[[Home|Home]] | [[Back|Configuration]] | [[Next|Movie-Export-Level]]
