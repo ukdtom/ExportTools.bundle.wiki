@@ -28,7 +28,7 @@ This procedure should also apply for similar errors while running ExportTools.bu
 
 ## Export Path
 
-sandersoni from the community was struggling with getting an export path right on a Synology NAS, where the Plex Server had the needed rights , and here's what he found out:
+sandersoni from the community was struggling with getting an export path right on a Synology NAS, where the Plex Server had the needed rights, and here's what he found out:
 
 ### Synology
 If you are not familiar with how to address your Synology NAS, you can find a valid path by checking the path to one of your PLEX libraries (Sections), and derive a path from that.
