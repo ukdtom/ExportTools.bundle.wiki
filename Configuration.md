@@ -26,7 +26,7 @@ During an export, a directory below the export path will be created named Export
 ### Wrap Lines
 Since some fields can be very long, you have the option to wrap the lines, meaning that after "Max line length", the field will continue on a new line
 
-### Seperator
+### Separator
 Here you can change the default separator, if exporting to a CSV file
 
 ### Default Sort Title to Title, if empty
