@@ -2,7 +2,7 @@
 
 ### Easy Installation:
 
-Use the Unsupported AppStore V2 for Plex which is an integral part of [WebTools](http://forums.plex.tv/discussion/288191/webtools-unsupported-appstore/p1)
+Use the Unsupported AppStore V2 for Plex which is an integral part of [WebTools](http://forums.plex.tv/discussion/288191/webtools-unsupported-appstore/p1) to install the ExportTools plugin for you.
 
 ### Manual Installation
 If you want/need to install ExportTools or WebTools manually, follow these steps:
