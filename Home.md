@@ -1,4 +1,4 @@
-# Welcome to the ExportTools Help Wiki!
+# ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) Welcome to the ExportTools Help Wiki!
 
 ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon.png)
 
@@ -6,35 +6,15 @@
 
 ***
 
+ExportTools is a plug-in designed to help users of Plex Media Server, organise and maintain their media and server.
 
-**NOTE**
-If running PMS on Windows, V1.4 or newer of PMS is required, if exporting to xlsx format.
-If not, use csv as output format on Windows
+This Wiki only exists due to the hard work of [trumpy81](http://forums.plex.tv/profile/discussions/trumpy81) !
 
-This is a plug-in, that will show up in [Plex](https://plex.tv/) as a channel, but is a lot more.
+**Note:** Before using ExportTools, you must have a fully installed and working Plex Media Server installation. To download and to configure Plex Media Server, see the support pages at [Plex](https://support.plex.tv/hc/en-us).
 
-It'll allow you to export a section into a [csv file](http://en.wikipedia.org/wiki/Comma-separated_values),
-or to an [xlsx file](https://en.wikipedia.org/wiki/Microsoft_Excel)
+**Note:** If you find any mistakes or omissions in this wiki, please alert [trumpy81](https://forums.plex.tv/messages/add/trumpy81), thanks!
 
-Please click below for further information:
 
-* [[Installation|Installation]]
-* [[Configuration|Configuration]]
-* [[Movie Export levels|Movie-Export-Level]]
-* [[TV Shows Export levels|TV-Series-Export-Level]]
-* [[Audio Export Levels|Audio-Export-Level]]
-* [[Photo Export Levels|Photo-Export-Level]]
-* [[Play lists Export Levels|Play-Lists-Export-Level]]
-* [[The result|The-Result]]
-* [[Trouble Shooting|Trouble-Shooting]]
-* [[Community Tips & Tricks|Community-Tips-and-Tricks]]
-* [Forum link](https://forums.plex.tv/discussion/254248)
-* [[Developer....Look here|Developer]]
-* [[License|License]]
-* [[Credits|Credits]]
 
-Best Regards
 
-Tommy
 
-Lead Developer
