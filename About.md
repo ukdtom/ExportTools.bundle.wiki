@@ -4,6 +4,8 @@ ExportTools is designed to allow you to export a list of all the files found in 
 
 The file may then be opened in Apache Open Office, Microsoft Office or any suitable program.
 
+**Note:** If exporting to .csv make sure you set the text encoding to UTF-8.
+
 The file will contain a plethora of information about the files in your Plex library based on the export levels you choose in ExportTools [[preferences|Configuration]].
 
 See the list contents under Export Levels for more details.
