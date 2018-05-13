@@ -15,7 +15,8 @@ If you want/need to install WebTools or ExportTools manually, follow these steps
 **Note:** You cannot currently install WebTools or ExportTools on the Nvidia Shield TV. See the Plex [Nvidia Shield](https://forums.plex.tv/categories/nvidia-shield) forum for details.
 
 Your Plug-ins folder should look something like this after manually installing WebTools or ExportTools.
-![](https://github.com/ukdtom/WebTools.bundle/blob/master/Wiki/WebTools/Installation/IWT-image01.png)
+
+![](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Install/Install-01.png)
 
 YUN = Your User Name.
 
