@@ -6,4 +6,4 @@ The file may then be opened in Apache Open Office, Microsoft Office or any suita
 
 The file will contain a plethora of information about the files in your Plex library.
 
-See the list under Export Levels for more details.
+See the lists under Export Levels for more details.
