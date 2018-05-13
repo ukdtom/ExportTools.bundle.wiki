@@ -1,6 +1,8 @@
-Here's the fields that will be exported for a photos:
+# ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) Photo Export Levels
 
-## Level 1
+Here are the fields that will be exported for photos:
+
+### Level 1
 * Photo ID
 * Title
 * Summary
@@ -8,18 +10,18 @@ Here's the fields that will be exported for a photos:
 * Added At
 * Updated At
 
-All of above, and:
+### Level 2
+All of the above, and:
 
-## Level 2
 * Media Width
 * Media Height
 * Media Aspect Ratio
 * Media Container
 * Media Title
 
-All of above, and:
+### Level 3
+All of the above, and:
 
-## Level 3
 * Part File Combined
 * Part File
 * Part File Path
@@ -27,3 +29,7 @@ All of above, and:
 * Part Size as Bytes
 * Part Container
 * Part Orientation
+
+***
+
+[[Home|Home]] | [[Back|Audio-Export-Level]] | [[Next|Play-Lists-Export-Level]]
