@@ -2,7 +2,7 @@
 * [[Home|Home]]
 * [[About ExportTools|About]]
 * [[Installing ExportTools|Installation]]
-* [[Configure ExportTools|Configuration]]
+* [[Configuring ExportTools|Configuration]]
 * [[Locating ExportTools|Locate-ET]]
 
 ### Export Levels
