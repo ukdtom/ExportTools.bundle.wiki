@@ -11,7 +11,7 @@ Create a directory, and name it something like "Export"
 
 On Windows, it could be something like: C:\Export
 
-On Linux (QNAP shown), it could be something like /share/MD0_DATA/Export
+On Linux (QNAP example shown), it could be something like /share/MD0_DATA/Export
 
 **Make sure, that the account that runs your Plex Media Server, has full rights to that directory**
 
