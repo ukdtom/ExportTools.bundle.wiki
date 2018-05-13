@@ -1,7 +1,9 @@
-Here's the fields that will be exported from a play list:
+# ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) Play List Export Levels
 
-# Movies/TV-Shows
-## Simple
+Here are the fields that will be exported from a play list:
+
+## Movies/TV-Shows
+### Simple
 * 'Media ID'
 * 'Type'
 * 'TV-Show'
@@ -14,7 +16,7 @@ Here's the fields that will be exported from a play list:
 * 'Duration'
 * 'File Name'
 
-## Basic
+### Basic
 All Simple fields, as well as:
 * 'Content Rating'
 * 'Tagline'
@@ -22,8 +24,8 @@ All Simple fields, as well as:
 * 'Added At'
 * 'Updated At'
 
-# Audio
-## Simple
+## Audio
+### Simple
 * 'Media ID'
 * 'Type'
 * 'Artist'
@@ -34,14 +36,14 @@ All Simple fields, as well as:
 * 'Duration'
 * 'File Name'
 
-## Basic
+### Basic
 All Simple fields, as well as:
 * 'Rating Count'
 * 'Added At'
 * 'Updated At'
 
-# Photo
-## Simple
+## Photo
+### Simple
 * 'Playlist ItemID'
 * 'Media ID'
 * 'Type'
@@ -50,9 +52,13 @@ All Simple fields, as well as:
 * 'Year'
 * 'File Name'
 
-## Basic
+### Basic
 All Simple fields, as well as:
 * 'Originally Available At'
 * 'Added At'
 * 'Updated At'
+
+***
+
+[[Home|Home]] | [[Back|Photo-Export-Level]] | [[Next|The-Result]]
 
