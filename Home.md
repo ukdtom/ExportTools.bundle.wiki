@@ -16,6 +16,8 @@ This plugin is brought to you by the Lead Developer [dane22](http://forums.plex.
 
 **Note:** If you find any mistakes or omissions in this wiki, please alert [trumpy81](https://forums.plex.tv/messages/add/trumpy81), thanks!
 
+***
+[[Next|About]]
 
 
 
