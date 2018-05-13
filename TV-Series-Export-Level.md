@@ -15,7 +15,7 @@ Here are the fields that will be exported for a TV Series:
 * Rating
 
 ### Level 2
-All of above, and:
+All of the above, and:
 
 * Studio
 * Originally Aired
@@ -30,7 +30,7 @@ All of above, and:
 * View Count
 
 ### Level 3
-All of above, and:
+All of the above, and:
 
 * Media Video Resolution
 * Media Video Duration
@@ -47,7 +47,7 @@ All of above, and:
 * Media Video Title
 
 ### Level 4
-All of above, and:
+All of the above, and:
 
 * MetaDb link (Supports TheTVDb, TheMovieDB, AniDB)
 * Part File Combined
@@ -67,7 +67,7 @@ All of above, and:
 * Required Bandwidths
 
 ### Level 5
-All of above, and:
+All of the above, and:
 
 * Video Stream Title
 * Video Stream Default
@@ -98,7 +98,7 @@ All of above, and:
 * Video Stream Required Bandwidths
 
 ### Level 6
-All of above, and:
+All of the above, and:
 
 * Audio Stream Selected
 * Audio Stream Default
@@ -128,7 +128,7 @@ All of above, and:
 * Subtitle Stream Required Bandwidths
 
 ### Level 666
-All of above, and:
+All of the above, and:
 
 * PMS Export Path       (Where subtitles etc are stored)
 
