@@ -20,7 +20,7 @@
 * [[Developer....Look here|Developer]]
 
 ### Licences
-* [[Licenses|Licenses]]
+* [[Licenses|License]]
 
 ### Credits
 * [[Credits|Credits]]
