@@ -1,3 +1,5 @@
+# ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) Locating ExportTools
+
 Plex Media Server offers many plugins under the title of _Plugins_ (formerly named Channels). These channels or plugins offer a wide variety of services and this is where you will find ExportTools.
 
 After you have installed the ExportTools plugin, it should appear in the Plugins menu on your Plex Media Server home page.
