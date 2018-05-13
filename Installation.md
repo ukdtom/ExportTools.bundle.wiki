@@ -7,7 +7,7 @@ Use the Unsupported AppStore V2 for Plex which is an integral part of [WebTools]
 ### Manual Installation
 If you want/need to install ExportTools or WebTools manually, follow these steps:
 
-* [Download ExportTools here](https://github.com/ukdtom/ExportTools.bundle/archive/master.zip) or [Download WebTools here](https://github.com/dagalufh/WebTools.bundle/releases/latest)
+* [Download ExportTools here](https://github.com/ukdtom/ExportTools.bundle/archive/master.zip) or [Download WebTools here](https://github.com/ukdtom/WebTools.bundle/archive/master.zip)
 * Extract all files from the zip file
 * Copy the extracted files to the [Plug-ins directory](https://support.plex.tv/hc/en-us/articles/201106098)
 * Make sure the directory is named ExportTools.bundle or WebTools.bundle (**NOT** ExportTools.bundle-master or WebTools.bundle-master)
