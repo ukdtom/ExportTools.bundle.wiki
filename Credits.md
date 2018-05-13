@@ -7,7 +7,7 @@ This Plug-In has been developed by the following people:
 
 Further credits go to:
 
-All people that [Contributed towards Plex2CSV](https://github.com/ukdtom/plex2csv.bundle/graphs/contributors), and who laid out the foundation of this plugin.
+All the people that [contributed towards Plex2CSV](https://github.com/ukdtom/plex2csv.bundle/graphs/contributors), and who laid out the foundation of the ExportTools plugin.
 
 Wiki built by trumpy81.
 
