@@ -1,25 +1,27 @@
-To configure this plug-in, click on the little gear icon on top right, after launching the Channel
+# ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) Configuring ExportTools
+
+To configure this plugin, click on the little gear icon on top right, after launching the plugin.
 
 ### Export Path
-When this channel is launched the first time, it'll default to put the exported file in the same directory as the first path of the library you are trying to export. To use a custom directory, do the following:
+When this plugin is launched for the first time, it will default to put the exported file in the same directory as the first path of the library you are trying to export. To use a custom directory, do the following:
 
 Deselect the setting for "Auto Select Export path to match the section exported"
 
-Creating a directory, and name it like "Export"
+Create a directory, and name it something like "Export"
 
-On Windows, it could be like: c:\Export
+On Windows, it could be something like: C:\Export
 
-On Linux (QNAP here, but could be others as well) , it could be like /share/MD0_DATA/Export
+On Linux (QNAP shown), it could be something like /share/MD0_DATA/Export
 
 **Make sure, that the account that runs your Plex Media Server, has full rights to that directory**
 
-Then when launching the ExportTools Channel, enter the path from above.
+Then when launching the ExportTools plugin, enter the path from above.
 
-During an export, a directory below the export path will be created named ExportTools, and in here, you'll find the exported csv or xlsx files following a naming standard of:
+During an export, a directory below the export path will be created named ExportTools and in there, you'll find the exported csv or xlsx files following a naming standard of:
 
 Name of Section-TimeStamp.csv or Name of Section-TimeStamp.xlsx
 
-Note: If above fails, then check out the [Community Tips & Tricks](https://github.com/ukdtom/ExportTools.bundle/wiki/Community-Tips-&-Tricks)
+Note: If the above fails, then check out the [Community Tips & Tricks](https://github.com/ukdtom/ExportTools.bundle/wiki/Community-Tips-&-Tricks)
 
 ### Wrap Lines
 Since some fields can be very long, you have the option to wrap the lines, meaning that after "Max line length", the field will continue on a new line
