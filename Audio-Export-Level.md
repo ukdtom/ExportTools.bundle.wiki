@@ -1,13 +1,15 @@
-## Level 1
+# ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) Audio Export Levels
+
+### Level 1
 * Media ID
 * Title
 * Album Artist
 * Album
 * Artist
 
-All of above, and:
+### Level 2
+All of the above, and:
 
-## Level 2
 * Rating Count
 * User Rating
 * Track No
@@ -17,9 +19,9 @@ All of above, and:
 * Updated
 * User rating
 
-All of above, and:
+### Level 3
+All of the above, and:
 
-## Level 3
 * Media ID
 * Bitrate
 * Audio Channels
@@ -27,9 +29,9 @@ All of above, and:
 * Container
 * Media Title
 
-All of above, and:
+### Level 4
+All of the above, and:
 
-## Level 4
 * Part Duration
 * Part File Combined
 * Part File
@@ -38,9 +40,9 @@ All of above, and:
 * Part Size as Bytes
 * Part Container
 
-All of above, and:
+### Level 5
+All of the above, and:
 
-## Level 5
 * Mood
 * Stream Selected
 * Stream Codec
@@ -62,3 +64,7 @@ All of above, and:
 * Loudness
 * lra
 * Peak
+
+***
+
+[[Home|Home]] | [[Back|TV-Series-Export-Level]] | [[Next|Photo-Export-Level]]
