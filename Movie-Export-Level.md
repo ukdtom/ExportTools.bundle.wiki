@@ -13,9 +13,9 @@ Here are the fields that will be exported for a movie:
 * Summary
 * Genres
 
-All of above, and:
-
 ### Level 2
+All of the above, and:
+
 * View Count
 * Last Viewed at
 * Tagline
@@ -26,9 +26,9 @@ All of above, and:
 * Directors
 * Roles
 
-All of above, and:
-
 ### Level 3
+All of the above, and:
+
 * Labels
 * Locked Fields
 * Extras
@@ -50,9 +50,9 @@ All of above, and:
 * Chapter Source (Can be either N/A, agent, media, mixed depending on where the info was fetched from)
 * Chapter Title
 
-All of above, and:
-
 ### Level 4
+All of the above, and:
+
 * Video Resolution
 * Bitrate
 * Width
@@ -64,9 +64,9 @@ All of above, and:
 * Container
 * Video FrameRate
 
-All of above, and:
-
 ### Level 5
+All of the above, and:
+
 * Part File Combined
 * Part File
 * Part File Path
@@ -79,9 +79,9 @@ All of above, and:
 * Part Deep Analysis Version
 * Required Bandwidths 
 
-All of above, and:
-
 ### Level 6
+All of the above, and:
+
 * Video Stream Title
 * Video Stream Default
 * Video Stream Index
@@ -138,9 +138,9 @@ All of above, and:
 * Subtitle Stream Selected
 * Subtitle Stream Required Bandwidths
 
-All of above, and:
-
 ### Level 666
+All of the above, and:
+
 * PMS Media Path      (Where subtitles, bif files (Index) etc are stored) (costly level...Req. an additional call pr. movie
 
 ***
