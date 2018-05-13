@@ -22,4 +22,4 @@ YUN = Your User Name.
 
 ***
 
-[[Home|Home]] | [[Back|About]] | [[Next|Configure]]
+[[Home|Home]] | [[Back|About]] | [[Next|Configuration]]
