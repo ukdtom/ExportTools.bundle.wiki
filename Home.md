@@ -12,7 +12,7 @@ ExportTools is a plugin designed to help users of Plex Media Server, organise an
 
 This plugin is brought to you by the Lead Developer [dane22](http://forums.plex.tv/profile/discussions/dane22) !
 
-**Note:** If you find any mistakes or omissions in this wiki, please alert [trumpy81](https://forums.plex.tv/messages/add/trumpy81), thanks!
+**Note:** If you find any mistakes or omissions in this wiki, please alert [trumpy81](https://forums.plex.tv/messages/add/trumpy81), who wrote this cool wiki, thanks!
 
 ***
 [[Next|About]]
