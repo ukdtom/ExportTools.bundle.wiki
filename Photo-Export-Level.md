@@ -11,7 +11,7 @@ Here are the fields that will be exported for photos:
 * Updated At
 
 ### Level 2
-All of the above, and:
+All of the above, plus:
 
 * Media Width
 * Media Height
@@ -20,7 +20,7 @@ All of the above, and:
 * Media Title
 
 ### Level 3
-All of the above, and:
+All of the above, plus:
 
 * Part File Combined
 * Part File
