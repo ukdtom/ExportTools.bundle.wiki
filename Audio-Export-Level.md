@@ -10,7 +10,7 @@ Here are the fields that will be exported for Audio:
 * Artist
 
 ### Level 2
-All of the above, and:
+All of the above, plus:
 
 * Rating Count
 * User Rating
@@ -22,7 +22,7 @@ All of the above, and:
 * User rating
 
 ### Level 3
-All of the above, and:
+All of the above, plus:
 
 * Media ID
 * Bitrate
@@ -32,7 +32,7 @@ All of the above, and:
 * Media Title
 
 ### Level 4
-All of the above, and:
+All of the above, plus:
 
 * Part Duration
 * Part File Combined
@@ -43,7 +43,7 @@ All of the above, and:
 * Part Container
 
 ### Level 5
-All of the above, and:
+All of the above, plus:
 
 * Mood
 * Stream Selected
