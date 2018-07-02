@@ -60,7 +60,7 @@ You can select between "Simple" and "Basic"
 The differences between those levels is the amount of data extracted from Plex.
 To see the difference, see [here](https://github.com/ukdtom/ExportTools.bundle/wiki/Play-Lists-Export-Level)
 
-### Check if files actually exist
+### Perform 'file present/accessibility' check.
 If this is selected, then the fields named "Accessible" and "Exists" will be populated with either one or zero on the following conditions:
 - Movie level 3 or above
 - TV-Show level 4 or above
@@ -70,6 +70,9 @@ Accessible means the file can be read.
 
 Exists means the file exists
 (Depending on permissions the two things may be different)
+
+### Timeout when requesting info from PMS in sec.
+This is the amount of time ExportTools will wait for PMS to respond before it will timeout.
 
 ***
 
