@@ -5,7 +5,7 @@ To configure this plugin, click on the little gear icon on top right, after laun
 ### Export Path
 When this plugin is launched for the first time, it will default to put the exported file in the same directory as the first path of the library you are trying to export. To use a custom directory, do the following:
 
-Deselect the setting for "Auto Select Export path to match the section exported"
+Deselect the setting for "Ignore export path and write output to the media storage instead"
 
 Create a directory, and name it something like "Export"
 
