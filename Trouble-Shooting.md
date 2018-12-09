@@ -4,13 +4,13 @@ If you encounter an issue, please create an issue report by clicking on the Issu
 
 To locate the ExportTools plugin logs:
 
-[PMS Logs](https://plexapp.zendesk.com/hc/en-us/articles/200250417-Log-File-Locations)
+[PMS Logs](https://support.plex.tv/articles/200250417-plex-media-server-log-files/)
 
 Then locate the ExportTools logs in the PMS Plugin Logs folder.
 
 They will be named: "com.plexapp.plugins.ExportTools.log" please gather all of the logs followed by a number as well.
 
-Logs can be provided publicly in your issues thread, or if you prefer to keep them private, then attach them to a private message sent to [dane22](https://forums.plex.tv/profile/dane22)
+Logs can be provided publicly in your issues thread, or if you prefer to keep them private, then attach them to a private message sent to [dane22](https://forums.plex.tv/u/dane22)
 
 Alternatively, use the [WebTools](https://github.com/ukdtom/WebTools.bundle/wiki) plugin to download the logs and attach the .zip file to your issue report or to a private message sent to dane22.
 
