@@ -3,7 +3,7 @@
 This Plug-In has been developed by the following people:
 
 
-* Tommy, A.K.A [dane22](https://forums.plex.tv/index.php/user/93609-dane22/), A Plex Community Member.
+* Tommy, A.K.A [dane22](https://forums.plex.tv/u/dane22), A Plex Community Member.
 
 Further credits go to:
 
