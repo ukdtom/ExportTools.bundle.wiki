@@ -2,6 +2,26 @@
 
 To configure this plugin, click on the little gear icon on top right, after launching the plugin.
 
+### Output format
+Here you select what format the generated file should be in. You have two options:
+1. [CSV](https://en.wikipedia.org/wiki/Comma-separated_values)
+2. [XLSX](https://en.wikipedia.org/wiki/Microsoft_Excel#File_formats)
+
+### Autosize column (xlsx only)
+When selected, and output format is set to xlsx, the width of the columns will be auto adjusted
+
+### Autosize row (xlsx only)
+When selected, and output format is set to xlsx, the hight of the rows will be auto adjusted
+
+### Export posters - Req. level 3 for movies, and level 2 for shows as a minimum. Takes longer time!
+When selected, the poster that is selected in Plex for a media, will be exported out as well
+
+### Poster height
+Height of the poster to be exported
+
+### Poster Width
+Width of the poster to be exported 
+
 ### Export Path
 When this plugin is launched for the first time, it will default to put the exported file in the same directory as the first path of the library you are trying to export. To use a custom directory, do the following:
 
