@@ -32,6 +32,13 @@ All of the above, plus:
 * Labels
 * Locked Fields
 * Extras
+* Extras-behindthescenes
+* Extras-deleted
+* Extras-featurette
+* Extras-interview
+* Extras-scene
+* Extras-short
+* Extras-trailer
 * Collections
 * Original Title
 * Added
