@@ -144,6 +144,8 @@ All of the above, plus:
 * Content Rating
 * Studio
 * Poster url
+* Amount of Episodes
+* Amount of Seasons
 
 ### Show only 2    (All of Show 1, as well as fields below)
 * Directors
