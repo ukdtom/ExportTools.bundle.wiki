@@ -56,6 +56,7 @@ All of the above, plus:
 * Arts URI
 * Chapter Source (Can be either N/A, agent, media, mixed depending on where the info was fetched from)
 * Chapter Title
+* Chapter Count
 
 ### Level 4
 All of the above, plus:
