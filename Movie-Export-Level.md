@@ -26,6 +26,9 @@ All of the above, plus:
 * Directors
 * Roles
 
+Note with above, that Writers, Directors and Roles are limited to 3 items each
+For full list, use a higher level
+
 ### Level 3
 All of the above, plus:
 
