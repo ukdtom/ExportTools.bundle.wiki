@@ -13,6 +13,7 @@ Here are the fields that will be exported for a TV Series:
 * Content Rating
 * Summary
 * Rating
+* User Rating
 
 ### Level 2
 All of the above, plus:
@@ -146,6 +147,7 @@ All of the above, plus:
 * Poster url
 * Amount of Episodes
 * Amount of Seasons
+* User Rating
 
 ### Show only 2    (All of Show 1, as well as fields below)
 * Directors
