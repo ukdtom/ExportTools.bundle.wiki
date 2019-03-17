@@ -25,6 +25,8 @@ All of the above, plus:
 * Duration
 * Directors
 * Roles
+* Audience Rating
+* User Rating
 
 Note with above, that Writers, Directors and Roles are limited to 3 items each
 For full list, use a higher level
