@@ -1,4 +1,5 @@
 If you are running a WebClient version 3.104.1 or above, then sadly Plex disabled graphical use of plugins
+Ref: https://forums.plex.tv/t/plex-web/20528/282
 
 As such, in order to run this plugin, press the little gear icon to go to settings
 
