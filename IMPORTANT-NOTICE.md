@@ -5,7 +5,7 @@ The Plex Webclient version 3.104.1 and above no longer provides a graphical inte
 Ref: https://forums.plex.tv/t/plex-web/20528/282
 
 When using Plex Webclient version 3.104.1 and above you **MUST** update ExportTools to version 2.0.0.1 or above.
-Version 2.0.0.1 works with all versions of the Webclient, so if running ExportTools V2.0.0.1 with a lower version of the Webclient, you can use the `normal` GUI as explained in this Wiki
+Version 2.0.0.1 works with all versions of the Webclient, so if running ExportTools V2.0.0.1 with a lower version of the Webclient, you can use the `normal` GUI as explained in this Wiki, and if using a newer Webclient, read ahead
 
 ---
 
