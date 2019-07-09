@@ -24,12 +24,12 @@ If you are running ExportTools for the first time, or if you have added or delet
 
 ![](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Important/3-SettingsSelect.png)
 
-Doing the above, might generate an error, but simply ignore that, and return to the settings page or if nothing appears to happen, then refresh your browser page and if necessary, click on the `Gear` icon to reopen the settings page.
+Doing the above, might generate an error, but simply ignore the error and return to the settings page, or if nothing appears to happen, then refresh your browser page and if necessary, click on the `Gear` icon to reopen the settings page.
 
-Then the `Select Library to export, and click Save` drop down menu should contain a list of all your libraries, so simply select the library you wish to export, and then click on the `Save` button.
+Now, the `Select Library to export, and click Save` drop down menu should contain a list of all your libraries, so simply select the library you wish to export, and then click on the `Save` button at the bottom of the page.
 
 ![](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Important/4-LibraryList.png)
 
 Now, go to your selected output directory, and you should find your output file as well as a status file named `*ExportTools-Status*` that will have it's file name updated for every 10 items processed.
 
-**Note:** Do not forget to configure ExportTools to suit your needs. [Configuration](https://github.com/ukdtom/ExportTools.bundle/wiki/Configuration)
+**Note:** Do not forget to configure the rest of ExportTools to suit your needs. [Configuration](https://github.com/ukdtom/ExportTools.bundle/wiki/Configuration)
