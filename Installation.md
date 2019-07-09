@@ -20,6 +20,8 @@ Your Plug-ins folder should look something like this after manually installing E
 
 YUN = Your User Name.
 
+**Note:** If you are using Plex Webclient version 3.104.1 or above, then see [Important Notice](https://github.com/ukdtom/ExportTools.bundle/wiki/IMPORTANT-NOTICE)
+
 ***
 
 [[Home|Home]] | [[Back|About]] | [[Next|Configuration]]
