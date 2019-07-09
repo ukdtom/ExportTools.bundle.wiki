@@ -10,13 +10,13 @@ Here you select what format the generated file should be in. You have two option
 2. [XLSX](https://en.wikipedia.org/wiki/Microsoft_Excel#File_formats)
 
 ### Autosize column (xlsx only)
-When selected, and output format is set to xlsx, the width of the columns will be auto adjusted
+When selected, and output format is set to xlsx, the width of the columns will be auto adjusted.
 
 ### Autosize row (xlsx only)
-When selected, and output format is set to xlsx, the hight of the rows will be auto adjusted
+When selected, and output format is set to xlsx, the height of the rows will be auto adjusted.
 
-### Export posters - Req. level 3 for movies, and level 2 for shows as a minimum. Takes longer time!
-When selected, the poster that is selected in Plex for a media, will be exported out as well
+### Export posters - Requires level 3 for Movies and level 2 for TV Shows as a minimum. This takes longer to process!
+When selected, the poster that is selected in Plex for your media, will be exported out as well.
 
 ### Poster height
 Height of the poster to be exported
@@ -28,14 +28,12 @@ Width of the poster to be exported
 When this plugin is launched for the first time, it will default to put the exported file in the same directory as the first path of the library you are trying to export. To use a custom directory, do the following:
 
 Deselect the setting for "Ignore export path and write output to the media storage instead"
-
 Create a directory, and name it something like "Export"
 
 On Windows, it could be something like: C:\Export
-
 On Linux (QNAP example shown), it could be something like /share/MD0_DATA/Export
 
-**Make sure, that the account that runs your Plex Media Server, has full rights to that directory**
+**Make sure, that the account that Plex Media Server runs under has full permissions to use that directory**
 
 Then when launching the ExportTools plugin, enter the path from above.
 
@@ -46,16 +44,16 @@ During an export, a directory below the export path will be created named Export
 **Note:** If the above fails, then check out the [Community Tips & Tricks](https://github.com/ukdtom/ExportTools.bundle/wiki/Community-Tips-&-Tricks)
 
 ### Wrap Lines
-Since some fields can be very long, you have the option to wrap the lines, meaning that after "Max line length", the field will continue on a new line
+Since some fields can be very long, you have the option to wrap the lines, meaning that after "Max. line length", the field will continue on a new line.
 
 ### Separator
-Here you can change the default separator, if exporting to a CSV file
+Here you can change the default separator, if exporting to a CSV file.
 
 ### Default Sort Title to Title, if empty
-If the Sort Title is not set, then export it as the title, instead of N/A
+If the Sort Title is not set, then export the same as the title, instead of N/A.
 
 ### Default Original Title to Title, if empty
-If the Original Title is not set, then export it as the title, instead of N/A
+If the Original Title is not set, then export the same as the title, instead of N/A.
 
 ### Movie export level
 You can select between 7 different export levels, namely "Level 1" up to "Level 666"
