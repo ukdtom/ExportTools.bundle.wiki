@@ -29,3 +29,5 @@ Then the `Select Library to export, and click Save` drop down menu should contai
 ![](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Important/4-LibraryList.png)
 
 Now, go to your selected output directory, and you should find your output file as well as a status file named `*ExportTools-Status*` that will have it's file name updated for every 10 items processed.
+
+**Note:** Do not forget to configure ExportTools to suit your needs. [](https://github.com/ukdtom/ExportTools.bundle/wiki/Configuration)
