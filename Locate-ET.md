@@ -1,6 +1,6 @@
 # ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) Locating ExportTools
 
-**Note:** If you are using Plex Webclient version 3.104.1 and above, then see [Important Notice](https://github.com/ukdtom/ExportTools.bundle/wiki/IMPORTANT-NOTICE)
+**Note:** If you are using Plex Webclient version 3.104.1 or above, then see [Important Notice](https://github.com/ukdtom/ExportTools.bundle/wiki/IMPORTANT-NOTICE)
 
 Plex Media Server offers many plugins under the title of _Plugins_ (formerly named Channels). These channels or plugins offer a wide variety of services and this is where you will find ExportTools.
 
