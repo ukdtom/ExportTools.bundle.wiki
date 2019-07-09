@@ -1,13 +1,20 @@
-Plex has removed the graphical interface for ExportTools in the Webclient version 3.104.1 and above.
+The Plex Webclient version 3.104.1 and above no longer provides a graphical interface to operate ExportTools.
 Ref: https://forums.plex.tv/t/plex-web/20528/282
 
-Therefore, to use ExportTools now, first you must go to Plex settings > server > plugins and then move your mouse over the ExportTools icon and click on the Gear icon, as shown in the red box in the image below.
+You should also update ExportTools to version 2.0.0.1 or above.
+
+To use ExportTools with Webclient 3.104.1 or above, first you must go to Plex settings > server > plugins and then move your mouse over the ExportTools icon and click on the Gear icon, as shown in the red box in the image below.
 
 ![](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Important/1-GearIcon.png)
 
-This will open the settings page. Check all of the settings and make sure they are correct for your export level etc.
+This will open the settings page.
+
+---
 
 You will notice that the first entry on the settings page is named `Select Library to export, and click Save`.
+
+![](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Important/2-ExportToolsSettings.png)
+
 In this, during first run, or if you added or deleted a library, select `*** Reload Library List ***` and then hit the save button at the bottom of the page.
 Doing above, might generate an error, but simply ignore that, and return to the settings
 
