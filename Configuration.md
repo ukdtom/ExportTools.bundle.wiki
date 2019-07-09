@@ -30,8 +30,8 @@ When this plugin is launched for the first time, it will default to put the expo
 Deselect the setting for "Ignore export path and write output to the media storage instead"
 Create a directory, and name it something like "Export"
 
-On Windows, it could be something like: C:\Export
-On Linux (QNAP example shown), it could be something like /share/MD0_DATA/Export
+On Windows, it could be something like: C:\Export.
+On Linux (QNAP example shown), it could be something like /share/MD0_DATA/Export.
 
 **Make sure, that the account that Plex Media Server runs under has full permissions to use that directory**
 
