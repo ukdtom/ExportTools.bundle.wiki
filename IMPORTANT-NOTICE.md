@@ -1,3 +1,5 @@
+# ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) Important Notice
+
 The Plex Webclient version 3.104.1 and above no longer provides a graphical interface to operate ExportTools with.
 
 Ref: https://forums.plex.tv/t/plex-web/20528/282
