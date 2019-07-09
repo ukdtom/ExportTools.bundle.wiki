@@ -1,7 +1,7 @@
 Plex has removed the graphical interface for ExportTools in the Webclient version 3.104.1 and above.
 Ref: https://forums.plex.tv/t/plex-web/20528/282
 
-Therefore, to use ExportTools now, first you must go to Plex settings > server > plugins and then move your mouse over the ExportTools icon and click on the Gear icon.
+Therefore, to use ExportTools now, first you must go to Plex settings > server > plugins and then move your mouse over the ExportTools icon and click on the Gear icon, as shown in the red box in the image below.
 
 ![](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Important/1-GearIcon.png)
 
