@@ -3,6 +3,8 @@ Ref: https://forums.plex.tv/t/plex-web/20528/282
 
 Therefore, to use ExportTools now, first you must go to Plex settings > server > plugins and then move your mouse over the ExportTools icon and click on the Gear icon.
 
+![](Wiki/ExportTools/Important/1-Gear Icon.png)
+
 This will open the settings page. Check all of the settings and make sure they are correct for your export level etc.
 
 You will notice that the first entry on the settings page is named `Select Library to export, and click Save`.
