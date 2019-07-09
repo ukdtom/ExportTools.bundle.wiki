@@ -15,7 +15,7 @@ When selected, and output format is set to xlsx, the width of the columns will b
 ### Autosize row (xlsx only)
 When selected, and output format is set to xlsx, the height of the rows will be auto adjusted.
 
-### Export posters - Requires level 3 for Movies and level 2 for TV Shows as a minimum. This takes longer to process!
+### Export posters - Req. level 3 for movies, and level 2 for shows as a minimum. Takes longer time! 
 When selected, the poster that is selected in Plex for your media, will be exported out as well.
 
 ### Poster height
