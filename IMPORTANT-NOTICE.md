@@ -1,8 +1,10 @@
-The Plex Webclient version 3.104.1 and above no longer provides a graphical interface to operate ExportTools.
+The Plex Webclient version 3.104.1 and above no longer provides a graphical interface to operate ExportTools with.
 
 Ref: https://forums.plex.tv/t/plex-web/20528/282
 
 When using Plex Webclient version 3.104.1 and above you should update ExportTools to version 2.0.0.1 or above.
+
+---
 
 To use ExportTools with Webclient 3.104.1 or above, first you must go to `Plex settings > server > plugins` and then move your mouse over the ExportTools icon and click on the Gear icon, as shown in the red box in the image below.
 
