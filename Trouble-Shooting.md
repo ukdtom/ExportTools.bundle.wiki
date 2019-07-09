@@ -1,5 +1,7 @@
 # ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) Trouble Shooting
 
+**Note:** If you are using Plex Webclient version 3.104.1 or above, then see [Important Notice](https://github.com/ukdtom/ExportTools.bundle/wiki/IMPORTANT-NOTICE)
+
 If you encounter an issue, please create an issue report by clicking on the Issues tab above. Please fill out the information requested on the issue report page. We may also ask you for the ExportTools plugin logs.
 
 To locate the ExportTools plugin logs:
