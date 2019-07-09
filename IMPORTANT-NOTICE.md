@@ -20,7 +20,7 @@ You will notice that the first entry on the settings page is named `Select Libra
 
 ![](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Important/2-ExportToolsSettings.png)
 
-If you are running ExportTools for the first time, or if you have added or deleted a library, select `*** Reload Library List ***` and then hit the `Save` button at the bottom of the page.
+If you are running ExportTools for the first time, or if you have added or deleted a library, you should select `*** Reload Library List ***` from the drop down menu and then hit the `Save` button at the bottom of the page.
 
 ![](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Important/3-SettingsSelect.png)
 
