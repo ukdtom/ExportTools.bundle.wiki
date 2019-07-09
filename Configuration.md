@@ -1,5 +1,7 @@
 # ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) Configuring ExportTools
 
+**Note:** If you are using Plex Webclient version 3.104.1 or above, then see [Important Notice](https://github.com/ukdtom/ExportTools.bundle/wiki/IMPORTANT-NOTICE)
+
 To configure this plugin, click on the little gear icon on top right, after launching the plugin.
 
 ### Output format
