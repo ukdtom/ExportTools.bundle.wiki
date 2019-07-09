@@ -10,6 +10,8 @@ The file will contain a plethora of information about the files in your Plex lib
 
 See the list contents under Export Levels for more details.
 
+**Note:** If you are using Plex Webclient version 3.104.1 or above, then see [Important Notice](https://github.com/ukdtom/ExportTools.bundle/wiki/IMPORTANT-NOTICE)
+
 ***
 
 [[Home|Home]] | [[Back|Home]] | [[Next|Installation]]
