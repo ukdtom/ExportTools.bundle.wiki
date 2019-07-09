@@ -1,8 +1,8 @@
 # ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) About ExportTools
 
-ExportTools is designed to allow you to export a list of all the medias found in your Plex library to a .csv/.xlsx/m3u8 file.
+ExportTools is designed to allow you to export a list of all the media found in your Plex library to a .csv/.xlsx/m3u8 file.
 
-The file may then be opened in Apache Open Office, Microsoft Office or any suitable program.
+The file may then be opened in Apache Open Office, Microsoft Office or any other suitable program.
 
 **Note:** If exporting to .csv make sure you set the text encoding to UTF-8.
 
