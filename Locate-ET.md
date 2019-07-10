@@ -9,7 +9,7 @@ After you have installed the ExportTools plugin, it should appear in the Plugins
 The Plugins menu is located on the bottom left of the Plex Media Server Home page:
 ![](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Locate/LET-image01.png)
 
-A typical view of the Plugins menu in Plex Media server:
+A typical view of the Plugins menu in Plex Media Server:
 ![](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Locate/LET-image03.png)
 
 If you have not installed or configured ExportTools yet, then see the following pages:
