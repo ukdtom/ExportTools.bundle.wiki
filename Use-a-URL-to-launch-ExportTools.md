@@ -16,6 +16,8 @@ Before this URL will work, you must replace the following:
 
 The above is an example of what your URL should look like. Note: the Plex Token is not a real token.
 
+Go here to find your Plex Token: [finding-an-authentication-token-x-plex-token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
+
 **Note:** DO NOT show anyone your Plex Token. It is unique to your machine and anyone that has that token can wreak havoc on your server, so keep it hidden!
 
 **Note:** If your library name contains a space or any foreign characters, then use this https://www.urlencoder.org/ to discover how to encode the name in your URL. Also note that FireFox may auto-correct the URL, but do not be alarmed, the URL will work just the same.
