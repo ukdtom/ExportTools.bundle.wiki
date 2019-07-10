@@ -27,7 +27,7 @@ Go here to find your Plex Token: [finding-an-authentication-token-x-plex-token](
 
 **Note:** DO NOT show anyone your Plex Token. It is unique to your machine and anyone that has that token can wreak havoc on your server, so keep it hidden!
 
-**Note:** If your library name contains a space or any foreign characters, then use this https://www.urlencoder.org/ to discover how to encode the name in your URL. Also note that FireFox may auto-correct the URL, but do not be alarmed, the URL will work just the same.
+**Note:** If your library name contains a space or any foreign characters, then use this page: https://www.urlencoder.org/ to discover how to encode the name in your URL. Also note that FireFox may auto-correct the URL, but do not be alarmed, the URL will work just the same.
 
 ---
 
