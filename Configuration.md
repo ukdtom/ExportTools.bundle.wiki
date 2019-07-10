@@ -50,10 +50,10 @@ Since some fields can be very long, you have the option to wrap the lines, meani
 Here you can change the default separator, if exporting to a CSV file.
 
 ### Default Sort Title to Title, if empty
-If the Sort Title is not set, then export the same as the title, instead of N/A.
+If the Sort Title is not set, then export the Title as the Sort Title, instead of N/A.
 
 ### Default Original Title to Title, if empty
-If the Original Title is not set, then export the same as the title, instead of N/A.
+If the Original Title is not set, then export the Title as the Original Title, instead of N/A.
 
 ### Movie export level
 You can select between 7 different export levels, namely "Level 1" up to "Level 666"
