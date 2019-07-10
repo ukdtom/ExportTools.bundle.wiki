@@ -14,6 +14,8 @@ Before this URL will work, you must replace the following:
 
 **Note:** You must have ExportTools v2.0.0.1 or later installed for the URL to work.
 
+**Note:** After entering the URL your browser will display a blank page. You should check your output destination for the .csv or .xlsx file.
+
 ---
 
 `http://192.168.0.12:32400/applications/ExportTools/launch?title=Movies%204K&X-Plex-Token=zp7QZSowk_M-25_NpTrx`
