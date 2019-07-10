@@ -11,7 +11,7 @@ ExportTools is a plugin designed to help users of Plex Media Server, organise an
 **Note:** Before using ExportTools, you must have a fully installed and working Plex Media Server installation. To download and to configure Plex Media Server, see the support pages at [Plex](https://support.plex.tv/hc/en-us).
 
 
-# Important Notice:
+## Important Notice:
 If using Plex Web Client V 3.104.1, you MUST read this [this Wiki Page](https://github.com/ukdtom/ExportTools.bundle/wiki/IMPORTANT-NOTICE)
 
 ***
