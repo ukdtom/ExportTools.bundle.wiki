@@ -11,7 +11,7 @@ This is the URL template you need to use. (No, it's not a real URL, it's just a 
 Before this URL will work, you must replace the following:
 
 1. IP-OF-PMS - replace this with the IP address of your Plex server machine.
-2. TITLE OF SECTION - replace with the name of the Plex library you wish to export.
+2. TITLE-OF-SECTION - replace with the name of the Plex library you wish to export.
 3. MY-TOKEN - replace this with your Plex Token
 
 **Note:** You must have ExportTools v2.0.0.1 or later installed for the URL to work.
