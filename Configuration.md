@@ -18,7 +18,7 @@ When selected, and output format is set to xlsx, the height of the rows will be 
 ### Export posters - Req. level 3 for movies, and level 2 for shows as a minimum. Takes longer time! 
 When selected, the poster that is selected in Plex for your media, will be exported out as well.
 
-### Poster height
+### Poster Height
 Height of the poster to be exported
 
 ### Poster Width
