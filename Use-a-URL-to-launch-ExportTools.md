@@ -12,6 +12,8 @@ Before this URL will work, you must replace the following:
 2. TITLE OF SECTION - replace with the name of the Plex library you wish to export.
 3. MY-TOKEN - replace this with your Plex Token
 
+**Note:** You must have ExportTools v2.0.0.1 or later installed for the URL to work.
+
 ---
 
 `http://192.168.0.12:32400/applications/ExportTools/launch?title=Movies%204K&X-Plex-Token=zp7QZSowk_M-25_NpTrx`
