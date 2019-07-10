@@ -1,0 +1,19 @@
+For the adventurous among you, you can run ExportTools by using a simple URL.
+
+This is the URL template you need to use. (No it's not a real URL, it's just a template)
+
+`http://IP-OF-PMS:32400/applications/ExportTools/launch?title=TITLE-OF-SECTION&X-Plex-Token=MY-TOKEN`
+
+Before this URL will work, you must replace the following:
+
+1. IP-OF-PMS - replace this with the IP address of your Plex server machine.
+2. TITLE OF SECTION - replace with the name of the Plex library you wish to export.
+3. MY-TOKEN - replace this with your Plex Token
+
+`http://192.168.0.12:32400/applications/ExportTools/launch?title=Movies 4K&X-Plex-Token=zp7QZSowk_M-25_NpTrx`
+
+The above is an example of what your URL should look like. Note: the Plex Token is not a real token.
+
+**Note:** DO NOT show anyone your Plex Token. It is unique to your machine and anyone that has that token can wreak havoc on your server, so keep it hidden!
+
+**Note:** If your library name contains a space or any foreign characters, then use this https://www.urlencoder.org/ to discover how to encode the name in your URL. Also note that FireFox may auto-correct the URL, but do not be alarmed, the URL will work just the same.
