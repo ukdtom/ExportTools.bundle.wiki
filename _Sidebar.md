@@ -15,6 +15,7 @@
 * [[Play lists Export Levels|Play-Lists-Export-Level]]
 
 ### Further Help
+* [[Use a URL to launch ExportTools|Use a URL to launch ExportTools]]
 * [[Trouble Shooting|Trouble-Shooting]]
 * [[Community Tips & Tricks|Community-Tips-and-Tricks]]
 * [[Developers...Look here|Developer]]
