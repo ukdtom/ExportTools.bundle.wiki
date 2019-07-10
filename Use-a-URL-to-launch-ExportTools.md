@@ -14,7 +14,8 @@ Before this URL will work, you must replace the following:
 
 `http://192.168.0.12:32400/applications/ExportTools/launch?title=Movies%204K&X-Plex-Token=zp7QZSowk_M-25_NpTrx`
 
-The above is an example of what your URL should look like. Note: the Plex Token is not a real token.
+The above is an example of what your URL could look like.
+**Note:** the Plex Token is not a real token.
 
 Go here to find your Plex Token: [finding-an-authentication-token-x-plex-token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
 
