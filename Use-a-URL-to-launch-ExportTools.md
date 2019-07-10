@@ -27,6 +27,7 @@ The above is an example of what your URL could look like.
 **Note:** the Plex Token is not a real token.
 
 Go here to find your Plex Token: [finding-an-authentication-token-x-plex-token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
+or use [WebTools](https://github.com/ukdtom/WebTools.bundle/wiki/TechInfo)
 
 **Note:** DO NOT show anyone your Plex Token. It is unique to your machine and anyone that has that token can wreak havoc on your server, so keep it hidden!
 
