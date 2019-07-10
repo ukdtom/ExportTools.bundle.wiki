@@ -27,4 +27,4 @@ Go here to find your Plex Token: [finding-an-authentication-token-x-plex-token](
 
 ---
 
-[[Home|Home]] | [[Back|Play-Lists-Export-Level]] | [[Next|Community-Tips-and-Tricks]]
+[[Home|Home]] | [[Back|Play-Lists-Export-Level]] | [[Next|Trouble Shooting]]
