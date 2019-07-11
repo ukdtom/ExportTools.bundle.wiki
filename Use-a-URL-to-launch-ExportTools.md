@@ -2,7 +2,7 @@
 
 For the adventurous among you, you can run ExportTools by using a simple URL.
 
-Just make sure you have setup ExpotTools to suit your needs before you attempt to use this URL method of launching ExportTools.
+Just make sure you have setup ExportTools to suit your needs before you attempt to use this URL method of launching ExportTools.
 
 This is the URL template you need to use. (No, it's not a real URL, it's just a template)
 
