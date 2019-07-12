@@ -22,13 +22,13 @@ You will notice that the first entry on the settings page is named `Select Libra
 
 ![](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Important/2-ExportToolsSettings.png)
 
-If you are running ExportTools for the first time, or if you have added or deleted a library, you should select `*** Reload Library List ***` from the drop down menu and then hit the `Save` button at the bottom of the page.
+If you are running ExportTools for the first time, or if you have added or deleted a library, you should select `*** Reload Library List ***` from the drop down menu and then hit the `Save` button at the bottom of the settings page.
 
 ![](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Important/3-SettingsSelect.png)
 
 Doing the above, might generate an error, but simply ignore the error and return to the settings page, or if nothing appears to happen, then refresh your browser page and if necessary, click on the `Gear` icon to reopen the settings page.
 
-Now, the `Select Library to export, and click Save` drop down menu should contain a list of all your libraries, so simply select the library you wish to export, and then click on the `Save` button at the bottom of the page.
+Now, the `Select Library to export, and click Save` drop down menu should contain a list of all your libraries, so simply select the library you wish to export, and then click on the `Save` button at the bottom of the settings page.
 
 ![](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Important/4-LibraryList.png)
 
