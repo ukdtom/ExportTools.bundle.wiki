@@ -40,7 +40,7 @@ You may also add an optional parameter, `skipts` that may be either true or fals
 
 This parameter allows you to skip the `TimeStamp` that is normally applied to the output file, so if set as follows, the output file would be named:
 
-* Parameter set to True = `Movies 4K-Level 1.csv`
+* Parameter set to  True = `Movies 4K-Level 1.csv`
 * Parameter set to False = `Movies 4K-Level 1-20190712-221752.csv`
 
 Place the parameter directly after the library name like so:
