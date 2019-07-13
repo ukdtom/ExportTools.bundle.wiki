@@ -48,8 +48,9 @@ You place the parameter directly after the library name like so:
 * Library%20Name&skipts=True
 * Library%20Name&skipts=False
 
-Example:
 `http://192.168.0.12:32400/applications/ExportTools/launch?title=August&skipts=False&X-Plex-Token=zp7QZSowk_M-25_NpTrx`
+
+Shown above is an example of the URL with the added parameter set to NOT skip the timestamp.
 
 **Note:** the Plex Token is not a real token.
 
