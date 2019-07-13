@@ -6,12 +6,12 @@ Just make sure you have setup ExportTools to suit your needs before you attempt 
 
 This is the URL template you need to use. (No, it's not a real URL, it's just a template)
 
-`http://IP-OF-PMS:32400/applications/ExportTools/launch?title=TITLE-OF-SECTION&X-Plex-Token=MY-TOKEN`
+`http://IP-OF-PMS:32400/applications/ExportTools/launch?title=-SECTION-&X-Plex-Token=MY-TOKEN`
 
 Before this URL will work, you must replace the following:
 
 1. IP-OF-PMS - replace this with the IP address of your Plex server machine.
-2. TITLE-OF-SECTION - replace with the name of the Plex library you wish to export.
+2. -SECTION- - replace with the name of the Plex library you wish to export.
 3. MY-TOKEN - replace this with your Plex Token
 
 **Note:** You must have ExportTools v2.0.0.2 or later installed for the URL to work.
@@ -36,12 +36,12 @@ or use [WebTools](https://github.com/ukdtom/WebTools.bundle/wiki/TechInfo)
 ---
 
 ### Optional
-I now also has an optional param, named `skipts` that can be either true or false
-It means to skip TimeStamp, so if set to true, output file would be named :
+You may also add an optional parameter, `skipts` that can be either true or false
+It means to skip TimeStamp, so if set to true, the output file would be named :
 `August-Level 1.csv` and if set to false: `August-Level 1-20190712-221752.csv`
 
-Param is optional, so no need to have it, if not needed, and here's a sample:
-`http://qnap2:32400/applications/ExportTools/launch?title=August&skipts=False&X-Plex-Token=y-XXXXX`
+Example:
+`http://PMS-IP-Address:32400/applications/ExportTools/launch?title=August&skipts=False&X-Plex-Token=y-XXXXX`
 
 ---
 
