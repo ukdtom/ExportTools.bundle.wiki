@@ -6,12 +6,12 @@ Just make sure you have setup ExportTools to suit your needs before you attempt 
 
 This is the URL template you need to use. (No, it's not a real URL, it's just a template)
 
-`http://IP-OF-PMS:32400/applications/ExportTools/launch?title=-SECTION-&X-Plex-Token=MY-TOKEN`
+`http://IP-OF-PMS:32400/applications/ExportTools/launch?title=SECTION-TITLE&X-Plex-Token=MY-TOKEN`
 
 Before this URL will work, you must replace the following:
 
 1. IP-OF-PMS - replace this with the IP address of your Plex server machine.
-2. -SECTION- - replace with the name of the Plex library you wish to export.
+2. SECTION-TITLE - replace with the name of the Plex library you wish to export.
 3. MY-TOKEN - replace this with your Plex Token
 
 **Note:** You must have ExportTools v2.0.0.2 or later installed for the URL to work.
@@ -41,7 +41,7 @@ It means to skip TimeStamp, so if set to true, the output file would be named :
 `August-Level 1.csv` and if set to false: `August-Level 1-20190712-221752.csv`
 
 Example:
-`http://PMS-IP-Address:32400/applications/ExportTools/launch?title=August&skipts=False&X-Plex-Token=y-XXXXX`
+`http://192.168.0.12:32400/applications/ExportTools/launch?title=August&`skipts=False`&X-Plex-Token=zp7QZSowk_M-25_NpTrx`
 
 ---
 
