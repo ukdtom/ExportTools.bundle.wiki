@@ -41,11 +41,13 @@ You may also add an optional parameter, `skipts` that can be either true or fals
 This parameter allows you to skip the `TimeStamp`, so if set to true, the output file would be named:
 
 Parameter set to true = `August-Level 1.csv`
+
 Parameter set to false = `August-Level 1-20190712-221752.csv`
 
 You place the parameter directly after the library name like so:
 
 Library%20Name&skipts=True
+
 Library%20Name&skipts=False
 
 Example:
