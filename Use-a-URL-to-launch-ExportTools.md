@@ -52,6 +52,8 @@ Place the parameter directly after the library name like so:
 
 Shown above is an example of the URL with the added parameter set to NOT skip the timestamp.
 
+The more astute among you will notice that an ampersand `&` is used to separate the parameters.
+
 **Note:** the Plex Token is not a real token.
 
 ---
