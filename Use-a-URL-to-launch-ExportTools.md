@@ -36,7 +36,7 @@ or use [WebTools](https://github.com/ukdtom/WebTools.bundle/wiki/TechInfo)
 ---
 
 ### Optional
-You may also add an optional parameter, `skipts` that can be either true or false.
+You may also add an optional parameter, `skipts` that may be either true or false.
 
 This parameter allows you to skip the `TimeStamp` that is normally applied to the output file, so if set as follows, the output file would be named:
 
