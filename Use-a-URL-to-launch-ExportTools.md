@@ -36,12 +36,22 @@ or use [WebTools](https://github.com/ukdtom/WebTools.bundle/wiki/TechInfo)
 ---
 
 ### Optional
-You may also add an optional parameter, `skipts` that can be either true or false
-It means to skip TimeStamp, so if set to true, the output file would be named :
-`August-Level 1.csv` and if set to false: `August-Level 1-20190712-221752.csv`
+You may also add an optional parameter, `skipts` that can be either true or false.
+
+This parameter allows you to skip the `TimeStamp`, so if set to true, the output file would be named:
+
+Parameter set to true = `August-Level 1.csv`
+Parameter set to false = `August-Level 1-20190712-221752.csv`
+
+You place the parameter directly after the library name like so:
+
+Library%20Name&skipts=True
+Library%20Name&skipts=False
 
 Example:
-`http://192.168.0.12:32400/applications/ExportTools/launch?title=August&`skipts=False`&X-Plex-Token=zp7QZSowk_M-25_NpTrx`
+`http://192.168.0.12:32400/applications/ExportTools/launch?title=August&skipts=False&X-Plex-Token=zp7QZSowk_M-25_NpTrx`
+
+**Note:** the Plex Token is not a real token.
 
 ---
 
