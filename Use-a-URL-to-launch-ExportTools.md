@@ -40,15 +40,15 @@ You may also add an optional parameter, `skipts` that can be either true or fals
 
 This parameter allows you to skip the `TimeStamp` that is normally applied to the output file, so if set as follows, the output file would be named:
 
-* Parameter set to true = `August-Level 1.csv`
-* Parameter set to false = `August-Level 1-20190712-221752.csv`
+* Parameter set to true = `Movies 4K-Level 1.csv`
+* Parameter set to false = `Movies 4K-Level 1-20190712-221752.csv`
 
 Place the parameter directly after the library name like so:
 
 * Library%20Name&skipts=True
 * Library%20Name&skipts=False
 
-`http://192.168.0.12:32400/applications/ExportTools/launch?title=August&skipts=False&X-Plex-Token=zp7QZSowk_M-25_NpTrx`
+`http://192.168.0.12:32400/applications/ExportTools/launch?title=Movies%204K&skipts=False&X-Plex-Token=zp7QZSowk_M-25_NpTrx`
 
 Shown above is an example of the URL with the added parameter set to NOT skip the timestamp.
 
