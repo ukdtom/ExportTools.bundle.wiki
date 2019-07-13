@@ -43,7 +43,7 @@ This parameter allows you to skip the `TimeStamp` that is normally applied to th
 * Parameter set to true = `August-Level 1.csv`
 * Parameter set to false = `August-Level 1-20190712-221752.csv`
 
-You place the parameter directly after the library name like so:
+Place the parameter directly after the library name like so:
 
 * Library%20Name&skipts=True
 * Library%20Name&skipts=False
