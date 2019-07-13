@@ -38,7 +38,7 @@ or use [WebTools](https://github.com/ukdtom/WebTools.bundle/wiki/TechInfo)
 ### Optional
 You may also add an optional parameter, `skipts` that can be either true or false.
 
-This parameter allows you to skip the `TimeStamp`, so if set to true, the output file would be named:
+This parameter allows you to skip the `TimeStamp` that is normally applied to the output file, so if set as follows, the output file would be named:
 
 * Parameter set to true = `August-Level 1.csv`
 * Parameter set to false = `August-Level 1-20190712-221752.csv`
