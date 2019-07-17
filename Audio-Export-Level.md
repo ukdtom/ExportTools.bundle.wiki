@@ -24,7 +24,6 @@ All of the above, plus:
 ### Level 3
 All of the above, plus:
 
-* Media ID
 * Bitrate
 * Audio Channels
 * Audio Codec
