@@ -133,7 +133,7 @@ All of the above, plus:
 
 * PMS Export Path       (Where subtitles etc are stored)
 
-### Show only 1    (Here we export only show info, and not episode info, and as such, much faster)
+### Show Only 1    (Here we export only show info, and not episode info, and as such, much faster)
 * Media ID
 * Title
 * Sort Title
@@ -149,13 +149,13 @@ All of the above, plus:
 * Amount of Seasons
 * User Rating
 
-### Show only 2    (All of Show 1, as well as fields below)
+### Show Only 2    (All of Show 1, as well as fields below)
 * Directors
 * Writers
 * Roles
 * Genres
 
-### Show only 3    (All of Show 1 + 2, as well as fields below)
+### Show Only 3    (All of Show 1 + 2, as well as fields below)
 * Location
 * MetaDB Link
 * Labels
