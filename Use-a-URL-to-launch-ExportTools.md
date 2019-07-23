@@ -4,6 +4,8 @@ For the adventurous among you, you can run ExportTools by using a simple URL.
 
 Just make sure you have setup ExportTools to suit your needs before you attempt to use this URL method of launching ExportTools.
 
+**NOTE:** This is for Movies, Shows, Episodes, Audio and Photo. Playlists can't be exported via an URL!
+
 This is the URL template you need to use. (No, it's not a real URL, it's just a template)
 
 `http://IP-OF-PMS:32400/applications/ExportTools/launch?title=SECTION-TITLE&X-Plex-Token=MY-TOKEN`
