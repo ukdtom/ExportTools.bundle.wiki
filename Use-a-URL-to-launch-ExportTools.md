@@ -72,9 +72,13 @@ Or this (without the date/time stamp parameter option):
 
 `http://192.168.0.12:32400/applications/ExportTools/launch?title=Movies%204K&level=Level%203&X-Plex-Token=XXXXXX`
 
-
-
 **Note:** This option does not work with Play Lists.
+
+See these pages for the levels you may use:
+* [[Movie Export levels|Movie-Export-Level]]
+* [[TV Shows Export levels|TV-Series-Export-Level]]
+* [[Audio Export Levels|Audio-Export-Level]]
+* [[Photo Export Levels|Photo-Export-Level]]
 
 ---
 
