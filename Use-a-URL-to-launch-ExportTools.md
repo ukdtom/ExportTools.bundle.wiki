@@ -37,7 +37,7 @@ or use [WebTools](https://github.com/ukdtom/WebTools.bundle/wiki/TechInfo)
 
 ---
 
-### Optional
+### Option 01 - Skip Date/Time Stamp
 You may also add an optional parameter, `skipts` that may be either true or false.
 
 This parameter allows you to skip the `TimeStamp` that is normally applied to the output file, so if set as follows, the output file would be named:
@@ -57,6 +57,24 @@ Shown above is an example of the URL with the added parameter set to NOT skip th
 The more astute among you will notice that an ampersand `&` is used to separate the parameters.
 
 **Note:** the Plex Token is not a real token.
+
+---
+### Option 02 - Specify Output Level
+
+If you wish to specify the output level, you may do so by including the following in the URL.
+
+level=Level 3
+
+So the URL should end up looking something like this:
+`http://192.168.0.12:32400/applications/ExportTools/launch?title=Movies%204K&skipts=False&level=Level%203&X-Plex-Token=XXXXXX`
+
+Or this (without the date/time stamp parameter option):
+
+`http://192.168.0.12:32400/applications/ExportTools/launch?title=Movies%204K&level=Level%203&X-Plex-Token=XXXXXX`
+
+
+
+**Note:** This option does not work with Play Lists.
 
 ---
 
