@@ -50,6 +50,11 @@ Place the parameter directly after the library name like so:
 * Library%20Name&skipts=True
 * Library%20Name&skipts=False
 
+Without URL encoding:
+
+* Library Name&skipts=True
+* Library Name&skipts=False
+
 `http://192.168.0.12:32400/applications/ExportTools/launch?title=Movies%204K&skipts=False&X-Plex-Token=zp7QZSowk_M-25_NpTrx`
 
 Shown above is an example of the URL with the added parameter set to NOT skip the timestamp.
@@ -63,12 +68,16 @@ The more astute among you will notice that an ampersand `&` is used to separate 
 
 If you wish to specify the output level, you may do so by including the following in the URL.
 
+level=Level%203
+
+Without URL encoding:
+
 level=Level 3
 
 So the URL should end up looking something like this:
 `http://192.168.0.12:32400/applications/ExportTools/launch?title=Movies%204K&skipts=False&level=Level%203&X-Plex-Token=XXXXXX`
 
-Or this (without the date/time stamp parameter option):
+Or this (without the date/time stamp parameter):
 
 `http://192.168.0.12:32400/applications/ExportTools/launch?title=Movies%204K&level=Level%203&X-Plex-Token=XXXXXX`
 
