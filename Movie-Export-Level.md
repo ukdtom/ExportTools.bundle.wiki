@@ -85,7 +85,7 @@ All of the above, plus:
 * Part File Path
 * Part Size
 * Part Size as Bytes
-* Part Indexed
+* Part Indexed (Has a bif file been generated)
 * Part Duration
 * Part Container
 * Part Optimized for Streaming
