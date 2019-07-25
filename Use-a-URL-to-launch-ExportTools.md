@@ -75,10 +75,10 @@ Without URL encoding:
 level=Level 3
 
 So the URL should end up looking something like this:
-`http://192.168.0.12:32400/applications/ExportTools/launch?title=Movies%204K&skipts=False&level=Level%203&X-Plex-Token=pz7QZSkow_M-25_NprTx`
+`http://192.168.0.12:32400/applications/ExportTools/launch?title=Movies%204K&skipts=True&level=Level%203&X-Plex-Token=pz7QZSkow_M-25_NprTx`
 
 After entering the URL, your browser should display a message similar to this:
-`I was asked via url to scan section: "Movies 4K" with skip timestamp set to "False" and with a level of "Level 3"`
+`I was asked via url to scan section: "Movies 4K" with skip timestamp set to "True" and with a level of "Level 3"`
 
 Or this (without the date/time stamp parameter):
 
