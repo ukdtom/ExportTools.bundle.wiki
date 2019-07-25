@@ -60,7 +60,7 @@ All of the above, plus:
 * Part Container
 * Part Video Profile
 * Part Optimized for Streaming
-* Part Indexed
+* Part Indexed (has a bif file been generated)
 * Extras
 * Accessible
 * Exists
