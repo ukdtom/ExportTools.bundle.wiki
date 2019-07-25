@@ -85,7 +85,7 @@ Or this (without the date/time stamp parameter):
 `http://192.168.0.12:32400/applications/ExportTools/launch?title=Movies%204K&level=Level%203&X-Plex-Token=pz7QZSkow_M-25_NprTx`
 
 After entering the URL, your browser should display a message similar to this:
-`I was asked via url to scan section: "Movies 4K" with a level of "Level 3"`
+`I was asked via url to scan section: "Movies 4K" with skip timestamp set to "False" and with a level of "Level 3"`
 
 See these pages for the levels you may use:
 * [[Movie Export levels|Movie-Export-Level]]
