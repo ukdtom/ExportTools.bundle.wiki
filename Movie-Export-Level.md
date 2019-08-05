@@ -199,7 +199,7 @@ Special levels are stand-alones, that do not include previous levels
 ### PlayCount 1 (Req. PMS V1.15 or above)
 * Media ID
 * Title
-* Total Playcount
+* Total Playcount (For all users!)
 * Added
 * File Path
 
