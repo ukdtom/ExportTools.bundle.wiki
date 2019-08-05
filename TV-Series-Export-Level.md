@@ -161,7 +161,7 @@ All of the above, plus:
 * Labels
 * Collections
 
-### PlayCount 1
+### PlayCount 1 (Req. PMS V1.15 or above)
 * Media ID
 * Series Title
 * Episode Title
