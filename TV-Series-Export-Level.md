@@ -161,6 +161,16 @@ All of the above, plus:
 * Labels
 * Collections
 
+### PlayCount 1
+* Media ID
+* Series Title
+* Episode Title
+* Season
+* Episode
+* Total Playcount
+* Added
+* File Path
+
 ***
 
 [[Home|Home]] | [[Back|Movie-Export-Level]] | [[Next|Audio-Export-Level]]
