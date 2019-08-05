@@ -196,7 +196,7 @@ Special levels are stand-alones, that do not include previous levels
 * Container
 * MetaDB Link
 
-### PlayCount 1
+### PlayCount 1 (Req. PMS V1.15 or above)
 * Media ID
 * Title
 * Total Playcount
