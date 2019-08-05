@@ -196,6 +196,13 @@ Special levels are stand-alones, that do not include previous levels
 * Container
 * MetaDB Link
 
+### PlayCount 1
+* Media ID
+* Title
+* Total Playcount
+* Added
+* File Path
+
 ***
 
 [[Home|Home]] | [[Back|Configuration]] | [[Next|TV-Series-Export-Level]]
