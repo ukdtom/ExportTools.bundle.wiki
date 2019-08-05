@@ -167,7 +167,7 @@ All of the above, plus:
 * Episode Title
 * Season
 * Episode
-* Total Playcount
+* Total Playcount (For all users!)
 * Added
 * File Path
 
