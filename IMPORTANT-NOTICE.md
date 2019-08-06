@@ -10,7 +10,14 @@ ExportTools version 2.0.0.1 works with all versions of the Plex Webclient, so if
 
 ---
 
-To use ExportTools with Webclient 3.104.1 or above, first you must go to `Plex settings > server > plugins` and then move your mouse over the ExportTools icon and click on the Gear icon, as shown in the red box in the image below.
+To use ExportTools with Webclient 3.104.1 or above, you have two options:
+
+* Launch via [URL](https://github.com/ukdtom/ExportTools.bundle/wiki/Use-a-URL-to-launch-ExportTools)
+* Launch via settings
+
+To launch via settings, read ahead:
+
+First you must go to `Plex settings > server > plugins` and then move your mouse over the ExportTools icon and click on the Gear icon, as shown in the red box in the image below.
 
 ![](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Important/1-GearIcon.png)
 
