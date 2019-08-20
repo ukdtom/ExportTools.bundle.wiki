@@ -2,7 +2,7 @@
 
 For the adventurous among you, you can run ExportTools by using a simple URL.
 
-Just make sure you have setup ExportTools to suit your needs before you attempt to use this URL method of launching ExportTools.
+Just make sure you have [setup](https://github.com/ukdtom/ExportTools.bundle/wiki/Configuration) ExportTools to suit your needs before you attempt to use this URL method of launching ExportTools.
 
 **NOTE:** This is for Movies, Shows, Episodes, Audio and Photo. Playlists can't be exported via an URL!
 
