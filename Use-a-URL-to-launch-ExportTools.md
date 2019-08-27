@@ -97,7 +97,7 @@ See these pages for the levels you may use:
 
 ### Option 03 - Output Playlist .m3u8 and .xlsx files
 
-If you wish to output a playlist and it's associated .xlx file then use the following URL:
+If you wish to output a playlist and it's associated .xlsx file then use the following URL:
 
 http://192.168.1.9:32400/applications/ExportTools/launch?title=Playlist-Title-Here&skipts=False&level=Basic&playlist=TrUe&X-Plex-Token=Plex-Token-Here
 
