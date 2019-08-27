@@ -4,6 +4,26 @@
 
 To configure this plugin, click on the little gear icon on top right, after launching the plugin.
 
+---
+
+ExportTools version 2.0.0.6 onwards
+
+### Select Library to export, and click Save
+
+This drop down menu has two options, *** idle *** and *** Reload Library List ***.
+
+If you choose *** Reload Library List *** and then click on save you will then need to click on the gear icon again and now the drop down menu should be populated with the names of your libraries.
+
+### Select Playlist to export, and click Save
+
+This drop down menu has two options, *** Idle *** and *** Reload Playlists ***.
+
+If you choose *** Reload Playlists *** and then click on save you will then need to click on the gear icon again and now the drop down menu should be populated with the names of your playlists.
+
+---
+
+All other versions
+
 ### Output format
 Here you select what format the generated file should be in. You have two options:
 1. [CSV](https://en.wikipedia.org/wiki/Comma-separated_values)
@@ -80,6 +100,10 @@ To see the difference, see [here](https://github.com/ukdtom/ExportTools.bundle/w
 You can select between "Simple" and "Basic"
 The differences between those levels is the amount of data extracted from Plex.
 To see the difference, see [here](https://github.com/ukdtom/ExportTools.bundle/wiki/Play-Lists-Export-Level)
+
+### create m3u8 playlist file
+This drop down menu has three options: disable, simple or enhanced
+Select the appropriate option to disable or to output a playlist.
 
 ### Perform 'file present/accessibility' check.
 If this is selected, then the fields named "Accessible" and "Exists" will be populated with either one or zero on the following conditions:
