@@ -103,7 +103,7 @@ If you wish to output a playlist .m3u8 file and it's associated .xlsx file then 
 
 `http://192.168.1.9:32400/applications/ExportTools/launch?title=Playlist-Title-Here&skipts=False&level=Basic&playlist=TrUe&X-Plex-Token=Plex-Token-Here`
 
-**Note:** Replace `Playlist-Title-Here` with the name of your playlist. Don't forget to encode any spaces with %20.
+**Note:** Replace `Playlist-Title-Here` with the name of your playlist. Don't forget to encode any spaces or other non-alpha numeric characters in your playlist name.
 
 **Note:** Replace `Plex-Token-Here` with your Plex Token.
 
