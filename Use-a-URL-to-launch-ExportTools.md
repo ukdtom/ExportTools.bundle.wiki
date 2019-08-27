@@ -102,6 +102,7 @@ If you wish to output a playlist and it's associated .xlx file then use the foll
 http://192.168.1.9:32400/applications/ExportTools/launch?title=Playlist-Title-Here&skipts=False&level=Basic&playlist=TrUe&X-Plex-Token=Plex-Token-Here
 
 **Note:** Replace `Playlist-Title-Here` with the name of your playlist. Don't forget to encode any spaces with %20.
+
 **Note:** Replace `Plex-Token-Here` with your Plex Token.
 
 ---
