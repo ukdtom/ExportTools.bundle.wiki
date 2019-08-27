@@ -103,7 +103,9 @@ To see the difference, see [here](https://github.com/ukdtom/ExportTools.bundle/w
 
 ### create m3u8 playlist file
 (This setting only available in ExportTools version 2.0.0.6 onwards)
+
 This drop down menu has three options: disable, simple or enhanced
+
 Select the appropriate option to disable or to output a playlist.
 
 ### Perform 'file present/accessibility' check.
