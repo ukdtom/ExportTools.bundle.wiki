@@ -105,6 +105,10 @@ http://192.168.1.9:32400/applications/ExportTools/launch?title=Playlist-Title-He
 
 **Note:** Replace `Plex-Token-Here` with your Plex Token.
 
+Example text shown on the web page after entering a suitable URL:
+
+"I was asked via url to scan section: "Pink Floyd - Animals" with skip timestamp set to "False" and with a level of "Basic". PlayList is set to True"
+
 ---
 
 [[Home|Home]] | [[Back|Play-Lists-Export-Level]] | [[Next|Trouble Shooting]]
