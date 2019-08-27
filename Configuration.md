@@ -6,7 +6,7 @@ To configure this plugin, click on the little gear icon on top right, after laun
 
 ---
 
-ExportTools version 2.0.0.6 onwards
+For ExportTools version 2.0.0.6 onwards
 
 ### Select Library to export, and click Save
 
@@ -22,7 +22,7 @@ If you choose *** Reload Playlists *** and then click on save you will then need
 
 ---
 
-All other versions
+For all versions
 
 ### Output format
 Here you select what format the generated file should be in. You have two options:
