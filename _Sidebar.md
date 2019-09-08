@@ -27,3 +27,6 @@
 
 ### Credits
 * [[Credits|Credits]]
+
+### Changelog
+* [[Changelog|https://github.com/ukdtom/ExportTools.bundle/blob/master/changelog.txt]]
