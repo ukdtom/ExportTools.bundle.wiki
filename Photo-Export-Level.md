@@ -20,6 +20,8 @@ All of the above, plus:
 * Media Title
 
 ### Level 3
+**Note**: With the word Part we mean the actual media files
+
 All of the above, plus:
 
 * Part File Combined
