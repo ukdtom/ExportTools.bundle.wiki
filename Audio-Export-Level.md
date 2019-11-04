@@ -31,6 +31,8 @@ All of the above, plus:
 * Media Title
 
 ### Level 4
+**Note**: With the word Part we mean the actual media files
+
 All of the above, plus:
 
 * Part Duration
