@@ -52,6 +52,8 @@ All of the above, plus:
 
 All of the above, plus:
 
+* Intro Start
+* Intro Stop
 * MetaDb link (Supports TheTVDb, TheMovieDB, AniDB)
 * Part File Combined
 * Part File
