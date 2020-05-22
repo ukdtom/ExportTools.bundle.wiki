@@ -105,6 +105,8 @@ All of the above, plus:
 ### Level 6
 All of the above, plus:
 
+* Audio Stream Title
+* Audio Stream Display Title
 * Audio Stream Selected
 * Audio Stream Default
 * Audio Stream Codec
