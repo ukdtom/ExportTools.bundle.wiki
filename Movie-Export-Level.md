@@ -56,7 +56,7 @@ All of the above, plus:
 * Subtitle Forced
 * Accessible
 * Exists
-* Metadb link (Supports IMDB, TheMovieDB, Data18)
+* Metadb link (Supports IMDB, TheMovieDB, Data18) (Note: Legacy after PMS V1.20.1.3213 if new Plex Agent is used)
 * Thumbs URI
 * Arts URI
 * Chapter Source (Can be either N/A, agent, media, mixed depending on where the info was fetched from)
