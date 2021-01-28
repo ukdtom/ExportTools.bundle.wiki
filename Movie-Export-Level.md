@@ -161,6 +161,7 @@ All of the above, plus:
 All of the above, plus:
 
 * PMS Media Path (Where subtitles, bif files (Index), etc. are stored) This is a costly level as it requires an additional call for every movie.
+* PMS Metadata Path
 
 ***
 
