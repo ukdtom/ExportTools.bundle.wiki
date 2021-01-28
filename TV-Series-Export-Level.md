@@ -169,6 +169,7 @@ All of the above, plus:
 * Labels
 * Collections
 * Delete Item Watched after days
+* PMS Metadata Path
 
 ### PlayCount 1 (Req. PMS V1.15 or above)
 * Media ID
