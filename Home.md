@@ -22,7 +22,7 @@ If using Plex Web Client V 3.104.1 or above, you MUST read this [this Wiki Page]
 ***
 This plugin is brought to you by the Lead Developer [dane22](https://forums.plex.tv/u/dane22/) !
 
-**Note:** If you find any errors or omissions in this wiki, please alert [trumpy81](https://forums.plex.tv/new-message?username=trumpy81&title=Regarding%20ExportTools%20Wiki), thanks!
+**Note:** If you find any errors or omissions in this Wiki, please alert trumpy81, thanks!
 
 ***
 [[Next|About]]
