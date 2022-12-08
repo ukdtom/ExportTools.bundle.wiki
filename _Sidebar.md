@@ -1,6 +1,6 @@
 ## [[Important Notice|Important Notice]]
 
-## **Note:** _This project is no longer being developed. Please see https://github.com/WebTools-NG/WebTools-NG/wiki_
+## **Note:** _This project is no longer being developed. Please see the [WebTools-NG](https://github.com/WebTools-NG/WebTools-NG/wiki) Wiki_
 
 ## ExportTools 4 Plex
 * [[Home|Home]]
