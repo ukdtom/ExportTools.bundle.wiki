@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) Locating ExportTools
+# Locating ExportTools
 
 **Note:** If you are using Plex Webclient version 3.104.1 or above, then see [Important Notice](https://github.com/ukdtom/ExportTools.bundle/wiki/IMPORTANT-NOTICE)
 
