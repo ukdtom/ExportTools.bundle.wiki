@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) Use a URL to launch ExportTools
+# Use a URL to launch ExportTools
 
 For the adventurous among you, you can run ExportTools by using a simple URL.
 
