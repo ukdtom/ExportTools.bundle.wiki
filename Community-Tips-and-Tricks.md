@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) Community Tips & Tricks
+# Community Tips & Tricks
 
 ## Corruption
 
