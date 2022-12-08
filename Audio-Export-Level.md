@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) Audio Export Levels
+# Audio Export Levels
 
 Here are the fields that will be exported for Audio:
 
