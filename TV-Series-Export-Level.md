@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) TV Series Export Levels
+# TV Series Export Levels
 
 Here are the fields that will be exported for a TV Series:
 
