@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/ukdtom/ExportTools.bundle/blob/master/Wiki/ExportTools/Home/Icon-48x48.png) About ExportTools
+# About ExportTools
 
 ExportTools is designed to allow you to export a list of all the media found in your Plex library to a .csv/.xlsx/m3u8 file.
 
