@@ -17,7 +17,7 @@ All the people that [contributed towards Plex2CSV](https://github.com/ukdtom/ple
 
 Wiki built by trumpy81, A Plex Community Member.
 
-**Note:** If you find any errors or omissions in this wiki, please alert [trumpy81](https://forums.plex.tv/u/trumpy81/summary), thanks!
+**Note:** If you find any errors or omissions in this wiki, please alert [trumpy81](https://github.com/ukdtom/ExportTools.bundle/issues), thanks!
 
 ***
 
