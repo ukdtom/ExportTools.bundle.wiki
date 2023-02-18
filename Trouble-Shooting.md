@@ -1,3 +1,9 @@
+## The ExportTools 4 Plex plugin is NO longer in development. Please try WebTools-NG, a standalone program that runs on any PC/Laptop. Visit the [WebTools-NG](https://github.com/WebTools-NG/WebTools-NG/wiki) Wiki for full details.
+
+### This site remains as a legacy only!
+
+***
+
 # Trouble Shooting
 
 **Note:** If you are using Plex Webclient version 3.104.1 or above, then see [Important Notice](https://github.com/ukdtom/ExportTools.bundle/wiki/IMPORTANT-NOTICE)
