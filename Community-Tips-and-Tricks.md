@@ -14,7 +14,7 @@ If “Extended” fails in PMS for Windows 8.1:
  
 1. Open the ExportTools.bundle log file in Word, Notepad, or Wordpad. The file is usually in this folder:
  
-“C:\users\<username>\AppData\Local\Plex Media Server\Logs\PMS Plugin Logs” with a file name like “com.plexapp.plugins.ExportTools.log”. Sort by “Date Modified” to get the latest.
+`C:\users\**Your User Name**\AppData\Local\Plex Media Server\Logs\PMS Plugin Logs` with a file name like `com.plexapp.plugins.ExportTools.log`. Sort by “Date Modified” to get the latest.
  
 2. Search for “Exception”. This is where the plugin has stopped and begins to write to the output.
 3. Scroll up a little bit to find the failed Media ID number. It will be the last request for Metadata before the failure and will look something like this (your IP and media ID number will differ):
